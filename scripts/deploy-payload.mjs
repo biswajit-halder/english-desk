@@ -27,9 +27,9 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = join(root, ".deploy");
 const bundlePath = join(root, "dist", "worker.js");
 
-const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || "a639f4e75a4c96ecc18e35c409e0b9d7";
-const WORKER_NAME = process.env.WORKER_NAME || "gk-desk";
-const KV_NAMESPACE_ID = process.env.KV_NAMESPACE_ID || "b59f13ef6f834b7aa1bc484c2dc5920e";
+const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || "3a1bde4dfab895fc44962d7370de6efc";
+const WORKER_NAME = process.env.WORKER_NAME || "english-desk-ssc";
+const KV_NAMESPACE_ID = process.env.KV_NAMESPACE_ID || "8d7c412931ca4274874d0ac6b8cfee10";
 const COMPATIBILITY_DATE = process.env.COMPATIBILITY_DATE || "2026-12-03";
 
 // A single self-contained module. Wrangler's own output splits the markdown
