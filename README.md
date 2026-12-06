@@ -1,6 +1,6 @@
 # English Desk · SSC CGL English Language
 
-**Live site:** [https://english-desk.pages.dev](https://english-desk.pages.dev) (Cloudflare Pages project `english-desk`).
+**Live site:** [https://english-desk-q0r.pages.dev](https://english-desk-q0r.pages.dev) (Cloudflare Pages project `english-desk`).
 
 A Cloudflare Pages site with a Pages Function (`dist/_worker.js`) that serves a topic-wise, class-wise
 English Language revision site for SSC CGL. The content follows Aman Sir's free English course
@@ -148,9 +148,11 @@ ordering in the folder; the URL slug drops it.
 
 ## Publishing
 
-The site is deployed through **Cloudflare Pages Git integration**: every push to `main` triggers a
-Cloudflare build (`npm run build`) that produces `dist/_worker.js`, and the Pages config in
-`wrangler.toml` (`pages_build_output_dir`, `kv_namespaces`, `vars`) is applied to the deployment.
+The site is deployed through **Cloudflare Pages Git integration**: the project is connected to
+`biswajit-halder/english-desk` with the build command `npm run build` and the output directory `dist`,
+so every push to `main` produces a fresh `dist/_worker.js` and publishes it. The Pages config in
+`wrangler.toml` (`pages_build_output_dir`, `kv_namespaces`, `vars`) is applied to the deployment, so the
+`PROGRESS` KV namespace is bound automatically.
 
 Manual alternative (when automatic deployments are disabled or for a local preview deploy):
 
@@ -159,10 +161,10 @@ npm run build
 npx wrangler pages deploy dist --project-name english-desk --branch main
 ```
 
+After deploying, check every live route with `node scripts/verify-live.mjs`.
+
 To publish to a different account, set its account id and update the KV namespace id in
 `wrangler.toml` first.
-
-After deploying, check every live route with `node scripts/verify-live.mjs`.
 
 ## Revision progress
 
