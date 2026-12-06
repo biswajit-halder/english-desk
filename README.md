@@ -170,6 +170,10 @@ curl -X POST "https://api.cloudflare.com/client/v4/pages/webhooks/deploy_hooks/<
 The hook id lives in the Cloudflare dashboard under **Workers & Pages → english-desk → Settings →
 Builds & deployments → Deploy hooks**. The secret value in GitHub is the hook URL.
 
+If this repository is later added to the **Cloudflare Pages** GitHub app, that build path works as
+well — the app and the workflow would then publish the same output twice, which is harmless but
+wasteful, so pick one.
+
 ### Manual deploy
 
 ```powershell
