@@ -148,24 +148,37 @@ ordering in the folder; the URL slug drops it.
 
 ## Publishing
 
-The site lives on **Cloudflare Pages** (project `english-desk`). The Pages project is already
-connected to `biswajit-halder/english-desk` with the build command `npm run build` and the output
-directory `dist`, and the Pages config in `wrangler.toml` (`pages_build_output_dir`, `kv_namespaces`,
-`vars`) is applied to the deployment, so the `PROGRESS` KV namespace is bound automatically.
+The site lives on **Cloudflare Pages** (project `english-desk`). The Pages project is connected to
+`biswajit-halder/english-desk` with the build command `npm run build` and the output directory `dist`,
+and the Pages config in `wrangler.toml` (`pages_build_output_dir`, `kv_namespaces`, `vars`) is applied
+to the deployment, so the `PROGRESS` KV namespace is bound automatically.
 
-To publish a change right now:
+### Automatic deploys (push → build → publish)
+
+`.github/workflows/deploy.yml` runs on every push to `main`. It POSTs the Cloudflare **deploy hook**
+stored in the repository secret `CLOUDFLARE_PAGES_DEPLOY_HOOK`; Cloudflare then clones `main`, runs
+`npm run build` and publishes `dist/_worker.js` to
+<https://english-desk-q0r.pages.dev>.
+
+To rotate the hook (or point it at another branch):
+
+```powershell
+npx wrangler pages project list          # find the project
+curl -X POST "https://api.cloudflare.com/client/v4/pages/webhooks/deploy_hooks/<hook-id>"
+```
+
+The hook id lives in the Cloudflare dashboard under **Workers & Pages → english-desk → Settings →
+Builds & deployments → Deploy hooks**. The secret value in GitHub is the hook URL.
+
+### Manual deploy
 
 ```powershell
 npm run build
 npx wrangler pages deploy dist --project-name english-desk --branch main
 ```
 
-To let Cloudflare build on every push instead, add this repository to the **Cloudflare Pages** GitHub
-app (GitHub → Settings → Apps → Cloudflare Pages → configure → add `english-desk`). The repository
-connection is already in place, so once the app has access, each push to `main` rebuilds and publishes
-on its own. Until then, use the manual command above — it publishes the same output.
-
-After deploying, check every live route with `node scripts/verify-live.mjs`.
+Both paths publish the same output. After deploying, check every live route with
+`node scripts/verify-live.mjs`.
 
 To publish to a different account, set its account id and update the KV namespace id in
 `wrangler.toml` first.

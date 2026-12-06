@@ -1,0 +1,32 @@
+name: Deploy to Cloudflare Pages
+
+# Every push to main starts a Cloudflare Pages build for the production branch.
+# The deploy hook URL is stored as the repository secret CLOUDFLARE_PAGES_DEPLOY_HOOK;
+# Cloudflare clones the repo, runs `npm run build` and publishes `dist/_worker.js`.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: Trigger the Pages build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start the Cloudflare Pages build for main
+        env:
+          DEPLOY_HOOK_URL: ${{ secrets.CLOUDFLARE_PAGES_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$DEPLOY_HOOK_URL" ]; then
+            echo "CLOUDFLARE_PAGES_DEPLOY_HOOK is not set" >&2
+            exit 1
+          fi
+          curl --fail --silent --show-error --request POST "$DEPLOY_HOOK_URL"
