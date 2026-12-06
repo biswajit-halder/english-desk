@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+*.log
+.DS_Store
+
+.deploy/
+test/.bundle.mjs
+test/.render.bundle.mjs

@@ -1,0 +1,16 @@
+name = "english-desk"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-03"
+
+[observability]
+enabled = true
+
+# Revision progress, stored server-side so it survives cache and site-data
+# clears. Namespace is created per account; swap the id if you deploy to a
+# different Cloudflare account.
+[[kv_namespaces]]
+binding = "PROGRESS"
+id = "8d7c412931ca4274874d0ac6b8cfee10"
+
+[vars]
+ENVIRONMENT = "production"

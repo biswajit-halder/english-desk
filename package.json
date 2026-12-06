@@ -1,0 +1,22 @@
+{
+  "name": "english-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "English Desk — SSC CGL English Language revision site on Cloudflare Pages",
+  "scripts": {
+    "gen": "node scripts/gen-content.mjs",
+    "dev": "npm run build && wrangler pages dev dist",
+    "build": "npm run gen && node scripts/build-pages.mjs",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name english-desk --branch main",
+    "bundle:test": "node scripts/bundle-test.mjs",
+    "validate": "node scripts/validate-content.mjs",
+    "test": "npm run gen && npm run validate && node test/render.test.mjs && npm run bundle:test && node test/smoke.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "^5.7.2",
+    "wrangler": "^4.170.0"
+  }
+}
