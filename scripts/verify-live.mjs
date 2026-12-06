@@ -73,9 +73,33 @@ async function probe(path, expect, extra, init) {
   }
 }
 
+/** Probe that must find a string and must NOT find another one. */
+async function probeAbsent(path, forbidden) {
+  const url = BASE + path;
+  try {
+    const res = await fetch(url, { redirect: "follow" });
+    const text = await res.text();
+    if (text.includes(forbidden)) {
+      failures += 1;
+      results.push({ ok: false, path, why: `still contains ${forbidden}` });
+    } else {
+      results.push({ ok: true, path });
+    }
+  } catch (err) {
+    failures += 1;
+    results.push({ ok: false, path, why: `fetch failed: ${err.message}` });
+  }
+}
+
 // --- static and structural routes -------------------------------------------
 
 await probe("/", 200, [["title", "<title>English Desk"]]);
+await probe("/", 200, [
+  ["brand", "ENGLISH<b>DESK</b>"],
+  ["brand mark", 'class="brand-mark">E<'],
+  ["tag pill", "SSC CGL · ENGLISH"],
+]);
+await probeAbsent("/", "GK<b>DESK</b>");
 for (const subject of subjectSet) {
   await probe(`/${subject}`, 200, [["subject index", subject]]);
 }

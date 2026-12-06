@@ -57,6 +57,12 @@ check("home returns 200", home.response.status === 200, String(home.response.sta
 check("home has title", home.text.includes("<title>English Desk"));
 check("home lists subjects", home.text.includes("Start Here") && home.text.includes("Passage Drills"));
 check("home has search form", home.text.includes('action="/search"'));
+check(
+  "home brands as English Desk",
+  home.text.includes("ENGLISH<b>DESK</b>") && home.text.includes('class="brand-mark">E<'),
+);
+check("home has no GK Desk branding", !home.text.includes("GK<b>DESK</b>"));
+check("home cross-links GK Desk", home.text.includes("gk-desk.pages.dev"));
 
 const index = await get("/grammar");
 check("subject index returns 200", index.response.status === 200);

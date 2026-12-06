@@ -327,22 +327,22 @@ export function layout({ title, description, content, bodyClass }: LayoutOptions
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%235b3df5'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' font-weight='700' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%235b3df5'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' font-weight='700' fill='white' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
 <style>${CSS}</style>
 </head>
 <body${bodyClass ? ` class="${esc(bodyClass)}"` : ""}>
 <a class="skip" href="#main">Skip to content</a>
 <div id="bar"></div>
 <header class="topbar">
-  <a class="brand" href="/"><span class="brand-mark">G</span><span>GK<b>DESK</b></span></a>
+  <a class="brand" href="/"><span class="brand-mark">E</span><span>ENGLISH<b>DESK</b></span></a>
   <span class="spacer"></span>
-  <span class="tag-pill">SSC CGL · GK</span>
+  <span class="tag-pill">SSC CGL · ENGLISH</span>
   <button class="icon-btn" id="skim-toggle" aria-label="Skim mode — bold facts only" title="Skim mode — bold facts only">◉</button>
   <button class="icon-btn" id="theme-toggle" aria-label="Switch between light and dark mode" title="Switch between light and dark mode">☾</button>
 </header>
 ${content}
 <footer class="footer wrap">
-  <span>GK DESK · BUILT FOR SSC CGL REVISION</span>
+  <span>ENGLISH DESK · BUILT FOR SSC CGL REVISION</span>
   <span>Progress saved to Cloudflare KV · ${esc(String(new Date().getFullYear()))}</span>
 </footer>
 <script>${CLIENT_SCRIPT}</script>
@@ -594,7 +594,7 @@ ${section.html}
 
   return layout({
     title: `${options.title} · English Desk · SSC CGL Revision`,
-    description: `${options.title} — ${options.topicTitle}, SSC CGL General Knowledge revision notes with quick sections and recall points.`,
+    description: `${options.title} — ${options.topicTitle}, SSC CGL English Language revision notes with quick sections and recall points.`,
     content,
   });
 }
