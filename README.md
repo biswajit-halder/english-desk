@@ -148,18 +148,22 @@ ordering in the folder; the URL slug drops it.
 
 ## Publishing
 
-The site is deployed through **Cloudflare Pages Git integration**: the project is connected to
-`biswajit-halder/english-desk` with the build command `npm run build` and the output directory `dist`,
-so every push to `main` produces a fresh `dist/_worker.js` and publishes it. The Pages config in
-`wrangler.toml` (`pages_build_output_dir`, `kv_namespaces`, `vars`) is applied to the deployment, so the
-`PROGRESS` KV namespace is bound automatically.
+The site lives on **Cloudflare Pages** (project `english-desk`). The Pages project is already
+connected to `biswajit-halder/english-desk` with the build command `npm run build` and the output
+directory `dist`, and the Pages config in `wrangler.toml` (`pages_build_output_dir`, `kv_namespaces`,
+`vars`) is applied to the deployment, so the `PROGRESS` KV namespace is bound automatically.
 
-Manual alternative (when automatic deployments are disabled or for a local preview deploy):
+To publish a change right now:
 
 ```powershell
 npm run build
 npx wrangler pages deploy dist --project-name english-desk --branch main
 ```
+
+To let Cloudflare build on every push instead, add this repository to the **Cloudflare Pages** GitHub
+app (GitHub → Settings → Apps → Cloudflare Pages → configure → add `english-desk`). The repository
+connection is already in place, so once the app has access, each push to `main` rebuilds and publishes
+on its own. Until then, use the manual command above — it publishes the same output.
 
 After deploying, check every live route with `node scripts/verify-live.mjs`.
 

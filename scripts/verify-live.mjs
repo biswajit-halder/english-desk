@@ -81,7 +81,7 @@ for (const subject of subjectSet) {
 }
 await probe("/robots.txt", 200, [["sitemap", "/sitemap.xml"]]);
 await probe("/sitemap.xml", 200, [["urlset", "<urlset"]]);
-await probe("/search?q=preamble", 200, [["results", "<mark>"]]);
+await probe("/search?q=reflexive", 200, [["results", "<mark>"]]);
 await probe("/search?q=zzzznotathing", 200, [["empty state", "No matches"]]);
 await probe("/api/progress", 200, [["revised", "revised"]], { headers: { "x-device-id": "verify-live-device" } });
 
