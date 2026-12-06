@@ -65,6 +65,24 @@ check("subject index lists topics", index.text.includes("pronouns"));
 const topic = await get("/grammar/pronouns");
 check("topic returns 200", topic.response.status === 200);
 check("topic lists chapters", topic.text.includes("Personal and Reflexive Pronouns"));
+check("topic lists practice videos", topic.text.includes("Practice videos"));
+check(
+  "practice link points at the practice class",
+  topic.text.includes("youtube.com/watch?v=Y5s9vhZYJtc"),
+);
+
+const topicWithoutPractice = await get("/grammar/voice");
+check(
+  "topic without practice shows no practice card",
+  !topicWithoutPractice.text.includes("Practice videos"),
+);
+
+const errorTopic = await get("/error-detection/error-patterns");
+check(
+  "error patterns topic lists practice videos",
+  errorTopic.text.includes("Practice videos") &&
+    errorTopic.text.includes("youtube.com/watch?v=HrjaW8u3B1U"),
+);
 
 const chapter = await get("/grammar/pronouns/personal-and-reflexive-pronouns");
 check("chapter returns 200", chapter.response.status === 200);
@@ -72,6 +90,10 @@ check("chapter renders sections", chapter.text.includes("replaces a noun"));
 check("chapter has toc chips", chapter.text.includes('class="toc"'));
 check("chapter has mark button", chapter.text.includes("data-rev-btn"));
 check("chapter links to its class", chapter.text.includes("youtube.com/watch?v="));
+check(
+  "chapter links to the practice class",
+  chapter.text.includes("watch?v=Y5s9vhZYJtc") && chapter.text.includes("Practice:"),
+);
 const chapterWithTable = await get("/grammar/tenses/the-twelve-tenses");
 check("chapter renders tables", chapterWithTable.text.includes("<table>"));
 check("chapter escapes html", !chapter.text.includes("<script>alert"));

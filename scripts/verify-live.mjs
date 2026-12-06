@@ -84,6 +84,14 @@ await probe("/sitemap.xml", 200, [["urlset", "<urlset"]]);
 await probe("/search?q=reflexive", 200, [["results", "<mark>"]]);
 await probe("/search?q=zzzznotathing", 200, [["empty state", "No matches"]]);
 await probe("/api/progress", 200, [["revised", "revised"]], { headers: { "x-device-id": "verify-live-device" } });
+await probe("/grammar/pronouns", 200, [
+  ["practice card", "Practice videos"],
+  ["practice link", "watch?v=Y5s9vhZYJtc"],
+]);
+await probe("/grammar/pronouns/personal-and-reflexive-pronouns", 200, [
+  ["practice link", "watch?v=Y5s9vhZYJtc"],
+]);
+await probe("/grammar/voice", 200, [["no practice card", "voice"]]);
 
 // --- every topic and chapter -------------------------------------------------
 

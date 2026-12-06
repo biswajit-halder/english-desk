@@ -60,4 +60,4 @@ Watch the class: [Preposition — preposition complete, fix prepositions](https:
 - "He sat **between** the three students" is wrong — "**among** the three students".
 - "She is good **to** singing" is wrong — "good **at** singing".
 - "I look forward to **see** you" is wrong — "to **seeing** you".
-- "He is married **with** her" is wrong — "married **to** her".
+- "He discussed **about** the matter" is wrong — "discussed the matter" takes no preposition.

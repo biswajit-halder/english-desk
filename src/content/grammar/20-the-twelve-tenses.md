@@ -66,7 +66,7 @@ Watch the class: [Tense — tense complete](https://www.youtube.com/watch?v=kjEb
 
 ## Exam traps
 
-- "I **am living** here since 2015" is wrong in formal English — "I **have been living** here since 2015."
+- "I **am living** here since 2015" is wrong — "I **have been living** here since 2015."
 - "He **has gone** yesterday" is wrong — a finished past time takes the past simple: "He **went** yesterday."
 - "**Since** last year" needs a present perfect, not a past perfect.
 - "I **will have finished** by tomorrow" is correct; "I **will finish** by tomorrow" is acceptable but the perfect stresses completion.

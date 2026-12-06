@@ -57,7 +57,7 @@ The superfluous practice class: [Superfluous practice](https://www.youtube.com/w
 - "accommodation" — two **m**, two **c**.
 - "recommend" — one **c**, two **m**.
 - "committee" — double **m**, double **t**, double **e**.
-- "occurrence" and "occurrence" — double **c** and double **r**.
+- "occurrence" is often written "occurence" — double **c** and double **r**.
 - "existence", "maintenance", "perseverance" — keep the **-ance/-ence** with the right middle vowel.
 - "separate" — the rule: "**there**" (question) or "**here**" (place) goes in the middle of "se**par**ate".
 - "definitely", "environment", "government", "immediately", "independent", "parallel", "privilege", "rhythm", "successful", "necessary", "questionnaire", "receipt", "restaurant", "maintenance", "embarrass", "occasionally".

@@ -8,6 +8,12 @@
  */
 import { CSS } from "./styles";
 import type { Section } from "./render";
+import {
+  FREE_PRACTICE_PLAYLIST,
+  playlistUrl,
+  practiceFor,
+  watchUrl,
+} from "./practice";
 
 export function esc(text: string): string {
   return String(text)
@@ -474,6 +480,24 @@ export function topicPage(options: {
     )
     .join("\n");
 
+  const practice = practiceFor(options.topicSlug);
+  const practiceBlock = practice.length
+    ? `
+<section class="practice">
+  <h2 class="h2">Practice videos</h2>
+  <p class="practice-note">The chapterwise error-practice classes for this topic, from the same course. The questions are on screen — work through them before ticking the chapter.</p>
+  <ul class="practice-list">
+    ${practice
+      .map(
+        (video) =>
+          `<li><a href="${esc(watchUrl(video))}" target="_blank" rel="noopener noreferrer">${esc(video.title)}</a></li>`,
+      )
+      .join("\n    ")}
+  </ul>
+  <p class="practice-foot"><a href="${esc(playlistUrl(FREE_PRACTICE_PLAYLIST))}" target="_blank" rel="noopener noreferrer">Open the full free practice batch playlist →</a></p>
+</section>`
+    : "";
+
   const content = `
 <header class="hero compact"><div class="in">
   <nav class="crumbs"><a href="/">Home</a><span class="sep">›</span><a href="/${options.subject.slug}">${esc(options.subject.title)}</a><span class="sep">›</span><span>${esc(options.topicTitle)}</span></nav>
@@ -484,6 +508,7 @@ export function topicPage(options: {
 <main class="page-body"><div class="wrap col">
   ${searchForm()}
   ${cards}
+  ${practiceBlock}
 </div></main>`;
 
   return layout({
@@ -531,6 +556,16 @@ ${section.html}
     ? `<a class="next" href="${esc(options.next.href)}"><span class="dir">Next →</span><strong>${esc(options.next.title)}</strong></a>`
     : "<span></span>";
 
+  const practice = practiceFor(options.topicSlug);
+  const practiceLine = practice.length
+    ? `<p class="practice-line"><strong>Practice:</strong> ${practice
+        .map(
+          (video) =>
+            `<a href="${esc(watchUrl(video))}" target="_blank" rel="noopener noreferrer">${esc(video.title)}</a>`,
+        )
+        .join(" · ")}</p>`
+    : "";
+
   const content = `
 <header class="hero compact"><div class="in">
   <nav class="crumbs"><a href="/">Home</a><span class="sep">›</span><a href="/${options.subject.slug}">${esc(options.subject.title)}</a><span class="sep">›</span><a href="/${options.subject.slug}/${options.topicSlug}">${esc(options.topicTitle)}</a></nav>
@@ -551,6 +586,7 @@ ${section.html}
     <button class="btn ghost sm" id="focus-toggle">Focus mode</button>
     <button class="btn sm" data-rev-btn data-key="${esc(options.key)}">Mark as revised</button>
   </div>
+  ${practiceLine}
   ${options.lead}
   ${sections}
   <nav class="pagenav">${prev}${next}</nav>

@@ -247,6 +247,31 @@ main{position:relative;z-index:1}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 22px;
   font-family:ui-sans-serif,system-ui,sans-serif}
 
+/* ---------- practice classes ---------- */
+.practice-line{margin:0 0 18px;font-size:.9rem;color:var(--fg2);
+  font-family:ui-sans-serif,system-ui,sans-serif}
+.practice-line strong{color:var(--mut);font-size:.72rem;font-weight:800;letter-spacing:.12em;
+  text-transform:uppercase;margin-right:8px}
+.practice-line a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--line2);
+  font-weight:600}
+.practice-line a:hover{border-bottom-color:var(--accent)}
+
+.practice{margin:30px 0 0;background:var(--surface);border:1px solid var(--line);
+  border-left:3px solid var(--accent);border-radius:5px;padding:20px 22px 18px;
+  box-shadow:var(--shadowSm)}
+.practice .h2{margin:0 0 6px;font-size:1.22rem}
+.practice-note{margin:0 0 14px;color:var(--mut);font-size:.9rem;max-width:62ch}
+.practice-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.practice-list li{margin:0}
+.practice-list a{display:inline-flex;align-items:center;gap:7px;background:var(--accentSoft);
+  color:var(--accent);border:1px solid var(--accent);border-radius:3px;padding:6px 13px;
+  font:700 .84rem/1.3 ui-sans-serif,system-ui,sans-serif;text-decoration:none}
+.practice-list a::after{content:"▶";font-size:.7rem;opacity:.8}
+.practice-list a:hover{filter:brightness(1.05)}
+.practice-foot{margin:14px 0 0;font-size:.86rem}
+.practice-foot a{color:var(--fg2);text-decoration:none;border-bottom:1px solid var(--line2)}
+.practice-foot a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
 details.sec{background:var(--surface);border:1px solid var(--line);
   border-left:3px solid hsl(var(--h) 58% 46%);border-radius:5px;margin:0 0 12px;
   box-shadow:var(--shadowSm);overflow:hidden}

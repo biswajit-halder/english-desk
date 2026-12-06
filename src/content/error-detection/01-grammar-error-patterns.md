@@ -18,7 +18,7 @@ The first practice lecture of the set: [Miscellaneous error practice — lecture
 - The verb agreeing with the nearest noun instead of the subject: "One of the boy**s are** absent" — "one" is singular: "one … **is** absent".
 - "**Each, every, either, neither**" with a plural verb: "Each of the students **were** late" — "**was**".
 - A collective noun with the wrong number: "The committee **have** decided" — usually "**has** decided".
-- A pronoun with a wrong antecedent: "The girls gave **their** consent" is correct; "The boys gave **their**" must match the noun.
+- A pronoun that does not match its antecedent: "The boys gave **her** consent" — the pronoun must agree with "boys": "**their**".
 
 ## Tense errors
 
@@ -72,7 +72,7 @@ The first practice lecture of the set: [Miscellaneous error practice — lecture
 ## Exam traps
 
 - In an error-detection question, only **one** part is wrong; if you find two, you have misread the question.
-- "Each other" is for two; "one another" for more than two.
-- "**Due to**" before a noun, "**because of**" before a noun, "**because**" before a clause.
-- "**No sooner…than**", not "no sooner…when".
-- "Cannot" is one word; "can not" is rare and usually means a different thing.
+- "The three boys helped **each other**" is wrong — "**one another**" is for more than two.
+- "**Because of** his carelessness, he failed" is wrong — "**Because** he was careless, he failed."
+- "No sooner **had** he spoken **when** the bell rang" is wrong — "**than**".
+- "He **can not** come" is normally marked wrong — write "**cannot**".

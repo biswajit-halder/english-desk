@@ -44,7 +44,7 @@ Watch the fourth basics class: [Basics of English grammar — part 4](https://ww
 
 - Uncountables: information, advice, furniture, luggage, equipment, news — no "-s".
 - Same form in both numbers: sheep, deer, fish, species, series.
-- Four genders: masculine, feminine, common, neuter.
+- Gender decides the pronoun: "the **king**" → "**his**", "the **queen**" → "**her**".
 - Three cases: subjective (I/he/we/they), objective (me/him/us/them), possessive (my/his/our/their).
 - "Who" does, "whom" receives, "whose" owns.
 

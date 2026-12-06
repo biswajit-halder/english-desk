@@ -17,8 +17,8 @@ Watch the class: [Narration — revision and traps](https://www.youtube.com/watc
 - Three changes: **tense**, **pronouns**, **time and place words**.
 - Past reporting verb shifts simple and continuous tenses one step back.
 - Perfect tenses shift only once: present perfect → past perfect; past perfect stays.
-- will → would; shall → should; can → could; may → might; must (duty) → had to.
-- Universal truths and habitual facts do not shift.
+- Modals shift one step back as well: will → would, shall → should, can → could, may → might, must (duty) → had to.
+- A universal truth or a habitual fact stays as it is — no shift.
 - Questions: yes–no → "if/whether"; wh-questions keep the wh-word; "do/does/did" disappears.
 - Commands: "told/ordered + object + to + V1"; requests: "asked/requested + object + to + V1".
 - Exclamations become statements with "exclaimed that"; wishes keep their tense.

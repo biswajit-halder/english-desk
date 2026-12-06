@@ -25,6 +25,23 @@ Study features:
 course. The chapterwise and miscellaneous practice lectures are folded into the **Exam traps** section of
 the topic they belong to, so no rule is left without its traps.
 
+### Practice videos
+
+The course is half practice: for every topic the teacher teaches the rule and then drills it with a
+chapterwise error-practice class. Those 21 practice classes are not written up here — they are **linked
+from the topic they belong to**:
+
+- each **topic page** ends with a **Practice videos** card listing the practice classes for that topic
+  (for example *Pronoun practice — part 1/2/3*), each opening inside the course playlist;
+- each **chapter page** carries a one-line **Practice:** strip with the same links;
+- the card also links the teacher's own
+  [free practice batch playlist](https://www.youtube.com/playlist?list=PLsMCL_P04son4HdwFAHVIQ8VjAv4BZ3BJ),
+  which holds every chapterwise practice class in one place.
+
+The mapping lives in `src/practice.ts` — one entry per topic slug, with the video id and its position in
+the course playlist. Topics without a practice class (voice, narration, conditionals, para jumbles,
+cloze test) show no card.
+
 ### Start Here — 6 chapters
 
 | # | Chapter | Course class |
@@ -87,6 +104,7 @@ src/
   pages.ts              HTML page shells and the client script
   render.ts             markdown -> HTML, collapsible sections
   styles.ts             the whole design system, light and dark
+  practice.ts           the course's practice classes, keyed by topic slug
   content.generated.ts  generated manifest — do not edit by hand
   content/<subject>/*.md one file per chapter
 scripts/
