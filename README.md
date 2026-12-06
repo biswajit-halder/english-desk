@@ -1,6 +1,6 @@
 # English Desk · SSC CGL English Language
 
-**Live site:** [https://english-desk-q0r.pages.dev](https://english-desk-q0r.pages.dev) (Cloudflare Pages project `english-desk`).
+**Live site:** [https://english-desk-ssc.pages.dev](https://english-desk-ssc.pages.dev) (Cloudflare Pages project `english-desk-ssc`).
 
 A Cloudflare Pages site with a Pages Function (`dist/_worker.js`) that serves a topic-wise, class-wise
 English Language revision site for SSC CGL. The content follows Aman Sir's free English course
@@ -148,7 +148,7 @@ ordering in the folder; the URL slug drops it.
 
 ## Publishing
 
-The site lives on **Cloudflare Pages** (project `english-desk`). The Pages project is connected to
+The site lives on **Cloudflare Pages** (project `english-desk-ssc`). The Pages project is connected to
 `biswajit-halder/english-desk` with the build command `npm run build` and the output directory `dist`,
 and the Pages config in `wrangler.toml` (`pages_build_output_dir`, `kv_namespaces`, `vars`) is applied
 to the deployment, so the `PROGRESS` KV namespace is bound automatically.
@@ -158,7 +158,7 @@ to the deployment, so the `PROGRESS` KV namespace is bound automatically.
 `.github/workflows/deploy.yml` runs on every push to `main`. It POSTs the Cloudflare **deploy hook**
 stored in the repository secret `CLOUDFLARE_PAGES_DEPLOY_HOOK`; Cloudflare then clones `main`, runs
 `npm run build` and publishes `dist/_worker.js` to
-<https://english-desk-q0r.pages.dev>.
+<https://english-desk-ssc.pages.dev>.
 
 To rotate the hook (or point it at another branch):
 
@@ -178,7 +178,7 @@ wasteful, so pick one.
 
 ```powershell
 npm run build
-npx wrangler pages deploy dist --project-name english-desk --branch main
+npx wrangler pages deploy dist --project-name english-desk-ssc --branch main
 ```
 
 Both paths publish the same output. After deploying, check every live route with

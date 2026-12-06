@@ -12,7 +12,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const BASE = (process.argv[2] || "https://english-desk-q0r.pages.dev").replace(/\/$/, "");
+const BASE = (process.argv[2] || "https://english-desk-ssc.pages.dev").replace(/\/$/, "");
 
 const manifestSrc = readFileSync(join(root, "src", "content.generated.ts"), "utf8");
 
