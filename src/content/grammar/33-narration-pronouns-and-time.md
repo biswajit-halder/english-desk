@@ -16,7 +16,7 @@ Watch the class: [Narration — pronoun and time changes](https://www.youtube.co
 - A pronoun changes to match the **new speaker** and the person being addressed.
 - If the speaker reports **his own** words, "I" becomes "he/she" and "me" becomes "him/her": "I am tired" → "He said that **he** was tired."
 - If the speaker reports the **listener's** words, "you" becomes "I": "You are late" → "He said that **I** was late."
-- If the speaker reports the words of a **third person**, "he" becomes "I" when the reporter is that person: "He told me, 'I am busy'" → "He said that **he** was busy."
+- If a third person reports what **he** said about himself, "I" becomes "he": "He told me, 'I am busy'" → "He told me that **he** was busy."
 - A **possessive** changes with its pronoun: "my → his/her", "our → their", "your → his/her/my".
 - With "**said**" the pronoun change can be ambiguous, so many exam writers prefer "**told me**" when a first person is involved.
 - A **demonstrative** changes with distance: "this → that", "these → those".
@@ -59,6 +59,6 @@ Watch the class: [Narration — pronoun and time changes](https://www.youtube.co
 
 - "He told me, '**You** are late'" → "He told me that **I** was late" — not "that you were late".
 - "She said, '**I** shall come tomorrow'" → "She said that **she would come the next day**."
-- "He said, '**Here** is the book'" → "He said that **there** was the book."
+- "He said, '**Here** is the book'" → "He said that **the book was there**."
 - "They said, '**We** won'" → "They said that **they** had won."
 - "He said, '**my** father'" → "He said that **his** father" — the possessive changes with the pronoun.

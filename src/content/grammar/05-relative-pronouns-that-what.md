@@ -34,7 +34,7 @@ Watch the class: [Relative pronoun — that vs what](https://www.youtube.com/wat
 - After "all" used as a pronoun meaning "the only thing": "**All what** he wants is money" is wrong in standard English — write "**All that** he wants is money" or "**What** he wants is money".
 - In exclamations: "**What** a beautiful day!" — here "what" is an exclamatory determiner, not a relative.
 - In questions asking for information: "**What** did he say?" — "which" asks a choice among known options.
-- "What" cannot be used after a noun: "the reason what he gave" is wrong — use "the reason **that/why** he gave".
+- "What" cannot be used after a noun: "the reason what he gave" is wrong — "the reason **that** he gave was weak".
 
 ## Quick recall
 

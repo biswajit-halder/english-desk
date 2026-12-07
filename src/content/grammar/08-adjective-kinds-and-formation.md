@@ -40,7 +40,7 @@ Watch the class: [Complete adjective — adjective concepts](https://www.youtube
 | **-ful** | full of | useful, beautiful, careful |
 | **-less** | without | careless, hopeless, flawless |
 | **-ous / -ious** | full of | dangerous, famous, curious |
-| **-ive / -ious** | having the nature of | active, costly, precious |
+| **-ive / -ious** | having the nature of | active, creative, precious |
 | **-able / -ible** | can be | comfortable, flexible, edible |
 | **-al** | relating to | national, natural, musical |
 | **-ic** | relating to | historic, comic, electric |
@@ -51,7 +51,7 @@ Watch the class: [Complete adjective — adjective concepts](https://www.youtube
 
 - Adjectives ending in **-ful** normally take **-fulness**: "careful → carefulness".
 - Adjectives ending in **-less** normally take **-lessness**: "careless → carelessness".
-- "**Few**" is the adjective, "**little**" the adjective — but "a little" is a phrase meaning "some".
+- "**Few**" goes with countable nouns and "**little**" with uncountable nouns; "**a few / a little**" mean "some".
 
 ## Quick recall
 
@@ -65,6 +65,6 @@ Watch the class: [Complete adjective — adjective concepts](https://www.youtube
 
 - "He is **alike** his brother" is wrong in formal English — "**like**" is correct: "He is like his brother."
 - "**Few** students came" = almost none; "**A few** students came" = some. Never swap them.
-- "The matter is **easy** to solve" is fine, but "The problem is **easier** to solve than that one" — the comparative must be the same word as the adjective.
-- "She is **more taller**" is wrong — either "**taller**" or "**more tall**", never both.
+- "The problem is **easier** to solve than that one" — use the comparative form, not "more easy".
+- "She is **more taller**" is wrong — write "**taller**", never both forms.
 - Do not use "**most**" before a noun in the sense of "very": "**most** intelligent students" is wrong; write "the **most** intelligent students".

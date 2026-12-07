@@ -15,7 +15,7 @@ Watch the class: [Conjunction — conjunction complete](https://www.youtube.com/
 
 - The seven coordinating conjunctions are remembered as **FANBOYS**: **for, and, nor, but, or, yet, so**.
 - A coordinating conjunction joins two **independent** clauses of equal rank: "He was tired, **but** he kept working."
-- When it joins two independent clauses, it is followed by a comma: "She called, **and** I answered."
+- When it joins two independent clauses, put a **comma before** the conjunction: "She called, **and** I answered."
 - "**So**" introduces a result: "It was late, **so** we left."
 - "**Because**" already gives a reason — never use "because" and "so" in the same sentence: "He was late **because** he missed the bus", not "because… so…".
 - "**Although**" already gives a contrast — never use "although" with "but": "**Although** he was tired, he worked" (not "…but he worked").

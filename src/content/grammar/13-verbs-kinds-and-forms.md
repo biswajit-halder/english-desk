@@ -15,7 +15,7 @@ Watch the class: [Verb — complete verb, verb chapter](https://www.youtube.com/
 
 - A **verb** expresses an action ("runs", "writes") or a state ("is", "seems", "belongs").
 - A verb is the only word class that shows **tense** and **mood** and agrees with the subject.
-- An **action verb** can be active ("He broke the glass") or causative ("He broke the glass" meaning "he caused it to break").
+- An action verb can be **active** ("He **broke** the glass") or **causative** ("He **had** the glass **broken**" — someone else broke it).
 - A **linking verb** joins the subject to a complement: "be", "seem", "become", "appear", "remain", "feel", "look", "smell", "taste", "sound", "turn", "grow".
 - A **stative verb** describes a state rather than an action: "know", "believe", "own", "belong", "contain", "consist", "lack", "matter".
 - A **transitive verb** needs an object: "She opened **the door**."
@@ -30,14 +30,14 @@ Watch the class: [Verb — complete verb, verb chapter](https://www.youtube.com/
 | Base form | write | I/you/we/they + base; after modals and "to" |
 | **-s / -es** form | writes | he/she/it + verb; singular subject |
 | **-ing** form | writing | continuous tenses; gerund; present participle |
-| Past form | wrote | simple past; past participle of irregular verbs |
+| Past form | wrote | simple past only (the participle is "written") |
 | Past participle | written | perfect tenses and passive voice |
 
 - The **subject–verb agreement** rule picks the right form: singular subject takes **-s** ("She writes"), plural takes the base ("They write").
 - Only the **third person singular** changes: "write → writes"; "go → goes"; "study → studies"; "fix → fixes".
 - Verbs ending in **-o, -ch, -s, -x, -sh** add **-es**: "go → goes", "watch → watches".
-- Irregular verbs keep the same past form for the simple past and the past participle: "write → wrote → written", "see → saw → seen".
-- Only the **past participle** of regular verbs takes **-ed**: "walk → walked → walked"; the irregular forms differ only in the participle: "take → took → taken".
+- Irregular verbs vary: "write → wrote → written", "see → saw → seen", but "bring → brought → brought".
+- Regular verbs take **-ed** for both past and participle: "walk → walked → walked"; irregular forms must be memorised: "take → took → taken".
 - An **auxiliary** helps form tense: "is", "am", "are", "was", "were", "has", "have", "had", "do", "does", "did", "will", "would", "can", "could", "may", "might", "must", "shall", "should".
 
 ## Quick recall

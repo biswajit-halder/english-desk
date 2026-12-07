@@ -36,14 +36,14 @@ Watch the class: [Tense — tense complete, usage and sequence](https://www.yout
 - The **past perfect** stays as it is: "She said she **had left** the day before."
 - The **future perfect** becomes the **past perfect**: "He said he **would have finished** by then."
 - A fact that is still true does not shift: "He said the earth **goes** round the sun"; "He said water **boils** at 100°C."
-- "Will" and "would" both become "would" in reported speech: "He said he **would** come."
+- "**Will**" becomes "**would**" in reported speech, while "**would**" stays "**would**": "He said he **would** come."
 
 ## Tense in conditionals and wishes
 
 - A **first conditional** (real future) uses present simple + will: "If it **rains**, we **will stay** indoors."
 - A **second conditional** (unreal present) uses past simple + would: "If I **were** rich, I **would** travel."
 - A **third conditional** (unreal past) uses past perfect + would have: "If she **had studied**, she **would have passed**."
-- A **mixed third conditional** changes the two clauses: "If I **had** met you, I **would have** been happy."
+- A **mixed conditional** pairs a past cause with a present result: "If I **had** taken the job, I **would be** in Delhi now."
 - In a **wish about the present**, use "**were**" and the past tense: "I wish I **were** taller."
 - In a **wish about the past**, use "**had**" + past participle: "I wish I **had** known."
 

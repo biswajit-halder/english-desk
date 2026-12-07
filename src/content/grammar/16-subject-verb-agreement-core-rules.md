@@ -23,7 +23,7 @@ Watch the class: [Subject verb agreement — sub verb](https://www.youtube.com/w
 
 - Two or more subjects joined by "**and**" take a **plural verb**: "Ravi and Sonia **are** here."
 - The exception is when the two nouns refer to the **same person or thing**: "The author and poet **is** visiting" — one person with two descriptions.
-- "Every", "each" and "either" make the following nouns separate units, so "and" still gives a plural verb: "Every boy and every girl **was** told" — careful, here "every" governs both.
+- "**Every**" and "**each**" before two singular nouns take a **singular** verb: "Every boy and every girl **was** told."
 
 ## Subjects joined by "or", "nor", "either…or", "neither…nor"
 
@@ -41,7 +41,7 @@ Watch the class: [Subject verb agreement — sub verb](https://www.youtube.com/w
 ## Distributive and collective subjects
 
 - "**Each**, **every**, **either**, **neither**" and "**one of**" are singular: "Each of the boys **has** a bag."
-- "**All, some, most, none, many, few, several, both**" take a plural verb: "All of the students **were** late."
+- "**All, some, most, none, many, few, several, both**" take a plural verb with countable nouns: "All of the students **were** late."
 - "**All**" and "**none**" follow the noun in the phrase: "All of the water **is** gone"; "None of the water **is** left."
 - A **collective noun** usually takes a singular verb when the group acts as one: "The committee **has** decided."
 - It takes a plural verb when the members act individually: "The committee **have** disagreed among themselves."

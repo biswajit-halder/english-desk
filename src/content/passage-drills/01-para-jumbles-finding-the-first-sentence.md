@@ -23,7 +23,7 @@ Watch the class: [PQRS — Para Jumbles, strategy for SSC](https://www.youtube.c
 
 - A **pronoun** cannot open a paragraph because it has nothing to refer to yet: "He had always wanted to travel." cannot be the first sentence.
 - The same applies to **demonstratives** — "This", "These", "That", "Those" — and to "such", "such as", "the same" and "the former".
-- A sentence that begins with "**and**, **but, so, then, besides**" or a comma cannot open a paragraph.
+- A sentence that begins with "**and**", "**but**" or "**so**" cannot open a paragraph; "then" and "besides" depend on context.
 - A relative pronoun ("**who, which, that**") at the start of a sentence usually needs a noun before it, so it also points to a later position.
 - The **first sentence must introduce** the people, things and ideas that the rest of the paragraph refers back to.
 

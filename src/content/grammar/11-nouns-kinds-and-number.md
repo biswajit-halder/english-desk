@@ -40,7 +40,7 @@ Watch the class: [Noun — complete noun, noun chapter](https://www.youtube.com/
 
 - Only the **head noun** takes the plural: "**commanders-in-chief**", "**passers-by**", "**lookers-on**".
 - For a compound ending in a preposition or phrase, the plural comes after the whole phrase: "**mothers-in-law**", "**attorneys at law**".
-- Irregular plurals with no singular: "cattle", "police", "people", "staff".
+- Plural-only nouns: "cattle", "police", "scissors", "trousers".
 - "Data" is plural in Latin but often used as singular in modern English.
 - "Crisis/crises", "thesis/theses", "basis/bases", "analysis/analyses" follow the "-is → -es" pattern.
 
@@ -57,8 +57,8 @@ Watch the class: [Noun — complete noun, noun chapter](https://www.youtube.com/
 - "Two **informations**" is wrong — "two pieces of information".
 - "**Furnitures**" and "**advices**" are wrong; "**furniture**" and "**advice**" are uncountable.
 - "The number of students **is**" uses a singular verb because "number" is the subject; "the number of students" is not "students".
-- "**Scissors**, **tongs** and **pliers**" are plural in form but take a singular verb when treated as one tool.
-- "**Myself** and **Ravi** went" — two subjects joined by "and" take a plural verb.
+- "**Scissors**, **tongs** and **pliers**" are plural in form; with "a pair of", use a singular verb: "This pair of scissors **is** sharp."
+- "**Ravi and I** went" — two subjects joined by "and" take a plural verb.
 - "He gave me **many** advices" is wrong — "much advice" or "several pieces of advice".
 - "A **sheeps**" is wrong — "a sheep"; the plural is also "sheep".
 - "The **staffs** of the hospital" is wrong in the collective sense — "the staff".

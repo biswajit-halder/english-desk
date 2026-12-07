@@ -14,7 +14,7 @@ Watch the class: [Advance verb — phrasal verbs and verb patterns](https://www.
 ## What a phrasal verb is
 
 - A **phrasal verb** is a verb plus a **particle** that together carry one meaning: "give **up**", "look **after**", "put **off**".
-- The particle is one of a small set: **up, down, in, out, on, off, over, away, back, through, along, around, down, up**.
+- The particle is one of a small set: **up, down, in, out, on, off, over, away, back, through, along, around**.
 - The meaning of the phrasal verb is usually **not** the sum of its parts: "look after" is not "look" + "after".
 - A phrasal verb must be **learned as one word**, just like an irregular verb.
 
@@ -54,7 +54,7 @@ Watch the class: [Advance verb — phrasal verbs and verb patterns](https://www.
 
 - Phrasal verb = verb + particle with one meaning.
 - Inseparable: look after, look into, put up with, get on with.
-- Separable: turn off, pick up — pronoun object follows the particle ("turn it off").
+- Separable: turn off, pick up — the pronoun object comes **before** the particle ("turn **it off**").
 - A particle cannot be separated from the verb by other words.
 - Prepositional phrases can be moved; phrasal verbs cannot.
 

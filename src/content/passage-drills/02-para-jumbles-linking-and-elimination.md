@@ -16,7 +16,7 @@ Watch the class: [PQRS — Para Jumbles, how to solve](https://www.youtube.com/w
 - Start by looking for a sentence that **mentions a noun** and another that **uses a pronoun** for it — those two must be adjacent, with the noun first.
 - A sentence with "**this**" or "**these**" must come immediately after the sentence that names the thing.
 - "**Such as**", "**for example**", "**like**" must follow the general statement they illustrate.
-- "**Because, since, as, due to**" usually explain the sentence that comes **after** them.
+- "**Because/since/as**" clauses usually explain the statement that comes **before** them; "**due to**" follows the noun it explains.
 - "**Therefore, thus, hence, consequently, as a result**" normally follow the cause and introduce the effect.
 - "**However, but, nevertheless, yet**" introduce a contrast and must follow the statement being contrasted.
 - "**Then, after that**" follow the earlier step; "**Before that, prior to**" come before it.

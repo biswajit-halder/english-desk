@@ -42,7 +42,7 @@ Watch the class: [Narration — reporting verbs](https://www.youtube.com/watch?v
 - "**Sympathised**" takes "with": "He sympathised with the victims."
 - "**Apologised**" takes "to" for a person and "for" for the reason: "She apologised to me for the delay."
 - "**Thanked**" takes "for": "He thanked me for the help."
-- "**Blamed**" takes "for": "He blamed the delay on the traffic."
+- "**Blamed**" takes "for" with a person and "on" with the thing: "He **blamed** the driver **for** the delay" / "He **blamed** the delay **on** the traffic."
 - "**Accused**" takes "of": "He accused the driver of negligence."
 - "**Charged**" takes "with": "He was charged with theft."
 - "**Criticised**" takes "for": "She criticised the plan for being impractical."

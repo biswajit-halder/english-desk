@@ -17,7 +17,7 @@ Watch the class: [Narration — exclamations and wishes](https://www.youtube.com
 - An exclamation with "**how**" also becomes a statement: "How happy she is!" → "He exclaimed that she **was very happy**."
 - The adverb "**very**" is often added when the "how" form loses its intensity: "How tall he is!" → "He exclaimed that he **was very tall**."
 - The reporting verb carries the emotion: "**exclaimed**", "**cried out**", "**shouted**", "**screamed**", "**muttered**".
-- An exclamation of **sorrow** uses "**lamented**" or "**wailed**": "Alas! We have lost!" → "He lamented that they had lost."
+- An exclamation of **sorrow** uses "**lamented**" or "**wailed**": "Alas! We have lost the game!" → "He lamented that **they had lost the game**."
 - An exclamation of **pain** uses "**groaned**"; of **relief** uses "**sighed**".
 
 ## Wishes

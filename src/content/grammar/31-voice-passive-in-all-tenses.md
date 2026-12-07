@@ -63,4 +63,4 @@ Watch the class: [Voice — passive in all tenses](https://www.youtube.com/watch
 - "He was **made to wait**" is correct; "He was **made waiting**" is wrong.
 - "The book **is written by** me" is wrong — "The book **was written by** me" (or "is being written").
 - "They **let** him escape" → "He **was allowed to escape**", not "He **was let to escape**" in formal exams.
-- "It **is said** that" needs the perfect infinitive in a fuller clause: "He is said **to be** honest."
+- "**It is said that** he is honest" → "He **is said to be** honest"; for a past state: "He **is said to have been** honest."

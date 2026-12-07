@@ -67,6 +67,6 @@ Watch the class: [Complete adjective — degrees of comparison](https://www.yout
 
 - "**More better**" and "**most best**" are always wrong.
 - "He is **one of the tallest** players" — the superlative needs "the".
-- "**Most** of the students" is correct (a pronoun), but "**most** students" is wrong.
-- "This is the **most unique**" is acceptable but "**more unique**" is preferred over "more unique"; "uniqueness" beats it.
+- "**Most students**" and "**most of the students**" are both correct; "**most of students**" is wrong.
+- "**The most unique**" and "**very unique**" are wrong in formal English — "unique" has no degrees; say "**the most unusual**".
 - "Than" must be followed by a comparative: "**more taller than**" is doubly wrong.

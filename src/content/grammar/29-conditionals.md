@@ -29,7 +29,7 @@ Watch the class: [Conditionals](https://www.youtube.com/watch?v=sR9rB_8FdFY&list
 ## Mixed conditionals
 
 - **Unreal cause, real result**: "If I **had** studied medicine, I **would be** a doctor now."
-- **Real cause, unreal result**: "If she **studies** hard, she **would have** passed" is wrong; use "If she **had studied** hard, she **would have passed**."
+- A mixed conditional can pair an unreal present with an unreal past: "**If she were more careful, she would have passed**."
 - A mixed conditional joins a past condition with a present result: "If I **had** taken that job, I **would be living** in Delhi now."
 - "**If**" clauses may be in the past and the main clause in the present, or the other way round, but the time reference must be clear.
 
@@ -48,7 +48,7 @@ Watch the class: [Conditionals](https://www.youtube.com/watch?v=sR9rB_8FdFY&list
 - "**Had** I known, I would have acted" is the inverted third conditional.
 - "**Should** you require help, please call" inverts "If you should require help".
 - An inverted clause needs a comma after it, exactly like a normal if-clause placed first.
-- "Did you know…?" and "Had you…?" are polite inversions; "Do you know…?" is the neutral form.
+- The inverted forms drop "if": "**Had** I known, I would have told you"; "**Were** I you, I would accept."
 
 ## Quick recall
 

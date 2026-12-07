@@ -26,8 +26,8 @@ Watch the class: [Complete adjective — position and order](https://www.youtube
 - **Before the noun**: "a **talented** boy", "**three** big boxes".
 - **After the linking verb**: "The boy **is talented**", "The boxes **were big**."
 - **After an indefinite pronoun**: "something **delicious**", "nothing **new**", "everything **important**".
-- **After a noun used as an adjective**: "a **something** new"? — no: "something **new**", the adjective follows the indefinite pronoun.
-- **Before a prepositional phrase**: "a book **on the table**", "a man **with a beard**" — the adjective comes before the prepositional phrase.
+- A **noun modifier** comes before the noun it modifies: "a **stone** wall", "a **cotton** shirt".
+- A **prepositional phrase** comes after the noun or adjective it modifies: "a book **on the table**", "a man **with a beard**".
 - "-ed" and "-ing" adjectives: a **"-ed"** adjective describes the thing's condition ("a broken window"), a **"-ing"** adjective describes the thing's action ("the breaking glass").
 - In compounds, the first noun normally takes the adjective: "a **paper** bag" (not "a bag paper" as a single word).
 
@@ -36,7 +36,7 @@ Watch the class: [Complete adjective — position and order](https://www.youtube
 - "**late**" before a noun gives a late example; after a verb it gives lateness: "a **late** train" vs "He arrived **late**."
 - "**hardly**" is an adverb meaning "scarcely"; "**hard**" is the adjective: "He works **hard**."
 - "**enough**" follows an adjective or adverb: "It is **warm enough** to plant."
-- "**near**" as an adjective means close; as an adverb it is archaic: "**near** the station".
+- "**Near**" is usually a preposition ("near the station"); "**nearly**" means "almost".
 - **"only"** must focus on one element: "**Only he** did it", "He **only** did it" (he did nothing else) — the placement changes the meaning.
 
 ## Quick recall
@@ -50,7 +50,7 @@ Watch the class: [Complete adjective — position and order](https://www.youtube
 ## Exam traps
 
 - "a **big black old wooden** car" breaks the order — "black" (colour) comes before "old" (age).
-- "a **new** pair of **shoes**" — "pair" is the head noun and "shoes" is a noun in apposition.
+- "a **new pair** of shoes" — "pair" is the head noun and "of shoes" completes it.
 - "**the** both boys" is wrong; use "both the boys" or "the two boys".
 - "**enough small**" is wrong — "**small enough**".
 - Never write "**more older**" or "**the most tallest**" — one comparative, one superlative.

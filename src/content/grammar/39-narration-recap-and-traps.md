@@ -47,7 +47,7 @@ Watch the class: [Narration — revision and traps](https://www.youtube.com/watc
 ## Exam traps
 
 - "He said **that** where I was going" is wrong — drop "that" before "where".
-- "She asked me **if** I would come or **not**" is acceptable; "**whether** I would come or not" is the safer form.
+- "**Whether** I would come or not" is correct; "**if** … or not" is not — use "whether" with "or not".
 - "He said **me** that he was busy" is wrong — "He **told** me…".
 - "They said **we** have won" is wrong — "They said that **they had** won."
 - "He suggested **me** to help" is wrong — "suggested **that I help**" or "suggested **helping**".

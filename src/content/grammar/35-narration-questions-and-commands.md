@@ -15,10 +15,10 @@ Watch the class: [Narration — questions and commands](https://www.youtube.com/
 
 - A yes–no question becomes "asked **if**" or "asked **whether**": "Are you ready?" → "He asked **if/whether** I was ready."
 - Use "if" for a simple yes–no question and "whether" when the meaning is uncertain or there is an alternative: "He asked **whether** I had come or not."
-- "Whether" is preferred before "or not" and before a preposition: "He asked **whether** I had come **or not**"; "He asked **whether** I had a pen **in my bag**."
+- "Whether" is preferred before "or not" and after a preposition: "He asked **whether** I had come **or not**"; "It depends on **whether** he agrees."
 - The auxiliary is removed and the rest of the question becomes a statement: "Do you know the answer?" → "He asked **if I knew** the answer."
 - The word "**do/does/did**" disappears from the reported question: "Did you finish it?" → "He asked **if I had finished** it."
-- "**Do**" can stay only in a question that is not reported as a question: "He asked **do** I want tea" is wrong.
+- The auxiliary "**do**" never stays in a reported question: "He asked **do** I want tea" is wrong — "He asked **whether I wanted** tea."
 
 ## Wh-questions
 

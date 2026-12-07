@@ -32,8 +32,8 @@ Watch the class: [Conjunction — conjunction complete, correlatives](https://ww
 - The two halves of a correlative pair must be **parallel**: "not only in theory **but also** in practice."
 - "Both … and" normally takes a **plural** verb; "either … or" and "neither … nor" follow the rule of proximity.
 - With "not only … but also", the **"but also"** part normally carries the main emphasis.
-- "Neither … nor" is followed by a negative idea expressed positively: "Neither he **nor** his brother came."
-- "Rather … than" is followed by a noun phrase or a gerund: "rather **staying** than going."
+- "Neither … nor" already carries the negative: "Neither he **nor** his brother came" (not "didn't come").
+- "**Would rather**" takes a bare verb: "I would rather **stay** than **travel**."
 - "Scarcely … when" is the fixed pair; "no sooner … than" is the fixed pair — never mix them.
 
 ## So and such
@@ -41,13 +41,13 @@ Watch the class: [Conjunction — conjunction complete, correlatives](https://ww
 - "**So** + adjective + **that** + clause": "The film was **so** boring **that** I fell asleep."
 - "**Such** + (a/an) + noun + **that** + clause": "It was **such** a boring film **that** I fell asleep."
 - Use "so" before an adjective, "such" before a noun phrase.
-- "So" cannot be used before a plural noun: "**so** many books" is correct, but "**such** many books" is wrong.
+- Before "many/much/few/little", use "**so**": "**so** many books", not "**such** many books".
 - "Such" must be followed by a noun phrase: "It was **such** a shame" (not "It was such shame").
 
 ## Special connectors
 
 - "**However**" and "**therefore**" are **sentence adverbs**: they are followed by a comma and start a new clause: "However, he was right."
-- "**Although**" and "**though**" can also be adverbs: "**Though** tired, he continued." — "though" with a comma is informal but accepted.
+- "**Though**" can also be an adverb at the end: "He continued, **though**."
 - "**Lest**" means "in order to avoid": "He spoke softly **lest** he should wake the baby."
 - "**Provided that**" and "**as long as**" express a condition: "You may enter **provided that** you have a pass."
 - "**Even if**" concedes a condition: "**Even if** it rains, we will go."
@@ -64,8 +64,8 @@ Watch the class: [Conjunction — conjunction complete, correlatives](https://ww
 
 ## Exam traps
 
-- "He is not only clever **but** also honest" is incomplete — "**but also**" is needed after "not only".
+- "He is not only clever **but honest**" is incomplete — the pair needs "**but also** honest".
 - "It was **so** many people" is correct; "**such** many people" is wrong.
-- "However he was tired, he worked" is wrong in formal English — "**However,** he was tired, he worked." Or use "**though**".
+- "**However he was tired, he worked**" is wrong — use "**However tired he was, he worked**" or "**Although he was tired, he worked**".
 - "No sooner he had arrived than" is wrong — "No sooner **had** he arrived **than**…"
 - "Neither of the answers **were** correct" — "neither" is singular, so use "**was**" in traditional exam usage.

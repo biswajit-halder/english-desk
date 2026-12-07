@@ -14,7 +14,7 @@ Watch the class: [Cloze Test — how to solve cloze test](https://www.youtube.co
 ## What the question asks
 
 - A cloze test gives a **passage** with **five blanks** and **five options** for each blank.
-- Every option is used **exactly once**, so the answer to one blank can be settled by the others.
+- Each blank has its own set of options — solve the blanks in order and re-read the whole passage at the end.
 - The test measures **reading comprehension and vocabulary**, not grammar alone.
 - The correct answer is always the word that makes the **paragraph's argument** work — not the most familiar word.
 
@@ -40,7 +40,7 @@ Watch the class: [Cloze Test — how to solve cloze test](https://www.youtube.co
 ## Quick recall
 
 - Read the whole passage first; note the topic and the argument's direction.
-- Every option is used once — the leftovers are evidence.
+- Work through the blanks in order; each solved word fixes the sense of the next.
 - Fit the blank by grammar first, meaning second.
 - Look for repeated theme words, pronoun references and connectives.
 - Re-read the passage with the answers in place before you answer.

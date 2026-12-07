@@ -39,10 +39,10 @@ Watch the class: [Preposition — preposition complete, fix prepositions](https:
 ## Rules about the object of a preposition
 
 - A preposition is followed by the **objective case** of a pronoun: "between you and **me**", "with **him**", "for **us**".
-- A noun after a preposition takes its **objective** case in formal English: "the letter **for** Mr Sharma" is wrong — "for Mr Sharma" (a proper noun in the objective case looks the same, but "for my **brother**" needs "my brother", not "my brother's" unless possessive is intended).
+- Nouns do not change form after a preposition: "a letter **for my brother**", not "for my brother's".
 - A preposition is followed by a **gerund**, never a bare infinitive: "fond of **reading**", "good at **swimming**".
 - "**To**" before a verb is an infinitive marker, but "to" before a noun is a preposition and takes a gerund: "look forward to **meeting** you", "object to **his** leaving".
-- A preposition must **not be split** from its object by a noun or an adverb: "looked **after** the child" (not "looked the child after"); "the chair **under** the table" (not "the chair under the table").
+- A preposition normally stays next to its object: "**looked after** the child", not "looked the child after".
 - A **phrasal verb** is the exception: "turn **off** the light" is fine, but the pronoun must follow the particle: "turn **it off**", never "turn off it".
 
 ## Quick recall

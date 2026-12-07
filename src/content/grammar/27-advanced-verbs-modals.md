@@ -14,11 +14,11 @@ Watch the class: [Advance verb — modals](https://www.youtube.com/watch?v=RF641
 ## The structural rules
 
 - A **modal** has **no third person -s**: "He **can** swim", not "He cans swim."
-- A modal has **no past form** except in "could", "would", "might", "may" and "shall".
+- Modals have no "-s" and no infinitive; their past counterparts are "**could**", "**would**", "**might**" and "**should**".
 - A modal is followed by the **base form** of the verb, with **no "to"**: "She **will go**", not "will to go".
 - A modal in the negative takes **"not"**: "He **cannot** go" — not "cannot to go".
-- A question is made with **do/does/did**: "**Can** you help me?" — never "Do you can help me?"
-- A modal cannot be used in the **continuous form** on its own: "He is caning" is wrong; write "He **must be working** now."
+- A modal question **inverts the modal and the subject**: "**Can** you help me?", never "Do you can help me?"
+- A modal cannot take "-ing" on its own: "He **must be working** now" uses "be" after the modal.
 - A modal has **no passive of its own**, but "can/must/should/will" + **be** + past participle works: "The work **must be done** today."
 - A modal can be followed by **have + past participle** to talk about the past: "He **must have left**."
 - A modal can be followed by **be + -ing**: "He **must be working** at the moment."
@@ -62,7 +62,7 @@ Watch the class: [Advance verb — modals](https://www.youtube.com/watch?v=RF641
 
 ## Quick recall
 
-- Modal + base verb, no "to", no -s, negative with "not", question with do/did.
+- Modal + base verb, no "to", no -s, negative with "not", question by inverting the modal.
 - Modal + have + V3 talks about the past; modal + be + V3 makes the passive.
 - Must = strong deduction or obligation; have to = external necessity.
 - Should have = regret or expectation; must have = deduction; can't have = disbelief.
@@ -74,5 +74,5 @@ Watch the class: [Advance verb — modals](https://www.youtube.com/watch?v=RF641
 - "Do you can help me?" is wrong — "**Can** you help me?"
 - "She **must be** worked hard" is wrong — "She **must have worked** hard."
 - "He **should have went**" is wrong — "**should have gone**" (perfect infinitive uses the past participle).
-- "They **must not** be at home" means "it is impossible that they are at home" — to forbid the possibility, use "**cannot**".
+- For a **negative deduction** use "**cannot/can't**": "They **can't** be at home — the lights are off." "Mustn't" means "are not allowed to".
 - "He **ought to** gone" is wrong — "**ought to have gone**".

@@ -19,21 +19,21 @@ Watch the class: [Subject verb agreement — tricky subjects](https://www.youtub
 - "Money, luggage, advice, progress, work (in the sense of a job)" are singular: "The work **is** hard."
 - A **title of a book, film or game** is singular: "**The Tempest** is a tragedy", "**Titanic** was a hit."
 - "The United States, the United Kingdom, the United Nations" are singular: "The United States **has** many states."
-- A **country or city name** ending in -s is singular: "The Philippines **is** an archipelago", "Paris **is** the capital."
+- A country name ending in **-s** is singular: "**The Philippines is** an archipelago", "**The Netherlands is** a European country."
 - "Mathematics **is** taught by a professor" — never "mathematics are".
 
 ## Words that are always plural
 
 - **Two-part objects** take a plural verb: "trousers, scissors, spectacles, tongs, jeans, pants, shorts, pyjamas, binoculars, shears".
 - "The scissors **are** on the table" — or "a pair of scissors **is** on the table".
-- **Plural-only nouns**: "cattle, police, people, staff, folk, clergy".
+- **Plural-only nouns**: "cattle, police, people, scissors, trousers".
 - "The police **are** investigating the case"; "The staff **are** very helpful."
-- Names ending in **-ese, -ish, -ian** are usually singular: "The Chinese **is** a hard language to learn", "The Pakistani **is** polite."
+- Language names ending in **-ese** are singular: "**Chinese is** a hard language"; the people are plural: "**The Chinese are** a proud people".
 
 ## Numbers, measurements and percentages
 
 - A **measurement or period of time** taken as one unit takes a singular verb: "Ten kilometres **is** a long walk", "Sixty years **is** a long time", "Five thousand rupees **is** a lot of money."
-- A **percentage** takes a singular verb: "Fifty percent of the students **is** from the northern states."
+- A **percentage** follows the noun after "of": "Fifty percent of the students **are** from the north"; "Fifty percent of the water **is** wasted."
 - "**Twenty-five degrees** Celsius **is** quite hot."
 - A **year** is singular: "2026 **is** the current year."
 
@@ -43,7 +43,7 @@ Watch the class: [Subject verb agreement — tricky subjects](https://www.youtub
 - "**The number of**" + plural noun → singular verb: "The number of students **was** high."
 - "**The majority of**" generally takes a plural verb in Indian exam usage: "The majority of the students **were** happy."
 - "**A pair of**" + plural noun → singular verb: "A pair of shoes **was** lying there."
-- "**A kind of**" + plural noun → singular verb: "A kind of bird **is** about to land."
+- "**A kind of**" + noun → singular verb: "A kind of bird **is** about to land."
 - "**A majority**" alone takes a plural verb in British usage; follow the surrounding context.
 
 ## Quick recall

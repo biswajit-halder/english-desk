@@ -18,7 +18,7 @@ Watch the course tour: [Free online course of English](https://www.youtube.com/w
 - **Pronouns** is the first full grammar chapter, followed by **adjectives**, **nouns**, **verbs**, **subject–verb agreement**, **adverbs**, **tenses**, **conjunctions**, **articles**, **prepositions**, **advanced verbs**, **conditionals**, **voice** and **narration**.
 - Most grammar topics have a **chapterwise error-practice class** right after the concept classes.
 - The course closes with **superfluous practice**, **para jumbles**, **cloze tests** and **31 miscellaneous error-practice lectures**.
-- The site follows that order exactly, but folds each practice class into the Exam traps section of the topic it belongs to.
+- The site follows that order exactly: the concept classes became chapters, the practice classes are linked from the topic they drill, and their recurring traps appear in each chapter's Exam traps card.
 
 ## How to use a chapter on this site
 

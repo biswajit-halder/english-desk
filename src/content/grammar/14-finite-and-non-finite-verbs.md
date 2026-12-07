@@ -18,7 +18,7 @@ Watch the class: [Verb — complete verb, finite and non-finite](https://www.you
 - "She **writes** letters" — "writes" is finite.
 - "Writing letters" — "writing" is not finite, so there is no sentence here.
 - A finite verb can be a **main verb** ("He ran") or an **auxiliary** ("He **has** run").
-- The verb part of a **verb phrase** is always finite: "**is running**", "**have been working**", "**will be awarded**".
+- A **verb phrase** has a finite auxiliary plus non-finite forms: "**is** running", "**have** been working", "**will** be awarded".
 
 ## Non-finite verbs
 

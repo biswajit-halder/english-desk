@@ -15,7 +15,7 @@ The first practice lecture of the set: [Miscellaneous error practice — lecture
 
 - A singular subject with a plural verb: "The list of items **are** wrong" — the subject is "list", so it is "**is**".
 - A plural subject with a singular verb: "The boys **has** finished" — "**have**".
-- The verb agreeing with the nearest noun instead of the subject: "One of the boy**s are** absent" — "one" is singular: "one … **is** absent".
+- The verb agreeing with the nearest noun instead of the subject: "One of the boys **are** absent" — "one" is singular: "one … **is** absent".
 - "**Each, every, either, neither**" with a plural verb: "Each of the students **were** late" — "**was**".
 - A collective noun with the wrong number: "The committee **have** decided" — usually "**has** decided".
 - A pronoun that does not match its antecedent: "The boys gave **her** consent" — the pronoun must agree with "boys": "**their**".
@@ -32,8 +32,8 @@ The first practice lecture of the set: [Miscellaneous error practice — lecture
 ## Article errors
 
 - An article before a plural or an uncountable noun: "She has **a** many friends", "**A** information" — drop the article or use "some".
-- "An" before a consonant sound: "**a** hour", "**an** university" — the rule follows the sound, not the letter.
-- A missing "the" before a specific noun: "I bought **the** book you asked for."
+- "An" before a vowel sound and "a" before a consonant sound: "**an** hour", "**a** university" — the rule follows the sound, not the letter.
+- A missing "the" before a specific noun: "I bought **a** book you asked for" — "**the**".
 - An unnecessary "the": "**The** life is uncertain" — "Life is uncertain."
 
 ## Preposition errors
@@ -41,13 +41,13 @@ The first practice lecture of the set: [Miscellaneous error practice — lecture
 - A wrong fixed collocation: "He is married **with** her" — "married **to** her"; "He is good **in** maths" — "good **at** maths"; "This is different **than** that" — "different **from** that".
 - "**Between**" for more than two: "He divided it **between** the three boys" — "**among**".
 - "**Since**" and "**for**" mixed up: "I have worked here **for** 2019" — "**since** 2019".
-- "**Despite of**" and "**because of**" used with a clause: "Despite **of** it rained" is wrong — "**Because** it rained".
+- "**Despite of** it rained" is doubly wrong — "**Because** it rained" (clause) or "**Despite** the rain" (phrase).
 - A preposition followed by an infinitive where a gerund is needed: "look forward to **meet** you" — "**meeting** you".
 
 ## Pronoun and conjunction errors
 
 - The wrong case after a preposition: "between you and **I**" — "**me**".
-- "**Who**" and "**whom**" reversed: "Whom did you call?" — "Who called you?"
+- "**Who**" used for an object: "**Who** did you call?" is marked wrong in formal exams — "**Whom** did you call?"
 - "Because" and "so" used together: "He was late **because**… **so**…" — keep one.
 - "Although" and "but" used together: "**Although** he tried, **but** he failed" — keep one.
 - "**Unless**" with an extra "if not": "Unless you **do not** study, you fail" — "Unless you study, you will fail."
@@ -59,7 +59,7 @@ The first practice lecture of the set: [Miscellaneous error practice — lecture
 - "Well" for the adjective "good": "He did the work **good**" — "**well**".
 - A misplaced modifier: "The boy in the red shirt who was wearing a cap" is ambiguous; put the modifier next to its noun.
 - Faulty parallelism: "She likes swimming **and** to run" — "swimming **and running**".
-- "**Can able**" and "**would have went**" — one modal per verb, and "would have **gone**".
+- "**Can able**" is wrong — "**be able to**"; "would have **went**" → "would have **gone**".
 
 ## Quick recall
 

@@ -18,11 +18,11 @@ The superfluous practice class: [Superfluous practice](https://www.youtube.com/w
 - "new **innovation**" → "innovation"; "end **result**" → "result"; "close **proximity**" → "proximity".
 - "unexpected **surprise**" → "surprise"; "completely **finished**" → "finished"; "absolutely **essential**" → "essential".
 - "joint **collaboration**" → "collaboration"; "unite **together**" → "unite"; "cooperate **together**" → "cooperate".
-- "enter **inside**" → "enter"; "exit **outside**" → "exit"; "outside **the** house" → "outside the house" — but "outside **of**" is wrong.
+- "enter **inside**" → "enter"; "exit **outside**" → "exit"; "**outside of** the house" → "outside the house".
 - "each and every" → "each"; "first and foremost" → "first"; "**all** and **whole**" → one of them.
 - "basic fundamentals" → "fundamentals"; "final outcome" → "outcome"; "brief summary" → "summary".
 - "repeat **again**" and "revert **back**" are the classic traps; also "ascend **up**", "descend **down**", "combine **together**".
-- "**Very** unique", "**most** perfect", "**completely** destroyed" — "very" cannot modify an absolute adjective.
+- "**Very unique**" and "**most perfect**" are wrong — an absolute adjective has no degrees; "**completely destroyed**" is fine.
 - "**Reason why**" is redundant — "the reason **that**" or simply "why".
 
 ## Confusable pairs
@@ -59,7 +59,7 @@ The superfluous practice class: [Superfluous practice](https://www.youtube.com/w
 - "committee" — double **m**, double **t**, double **e**.
 - "occurrence" is often written "occurence" — double **c** and double **r**.
 - "existence", "maintenance", "perseverance" — keep the **-ance/-ence** with the right middle vowel.
-- "separate" — the rule: "**there**" (question) or "**here**" (place) goes in the middle of "se**par**ate".
+- "**Separate**" has "**par**" in the middle — think of a "par" (pair) that splits things.
 - "definitely", "environment", "government", "immediately", "independent", "parallel", "privilege", "rhythm", "successful", "necessary", "questionnaire", "receipt", "restaurant", "maintenance", "embarrass", "occasionally".
 - "I**gn**ore", "be**gn**", "des**ign**" — the silent **g**.
 - "accom**mo**date", "com**mo**n", "sum**mo**n" — double **m**.

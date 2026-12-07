@@ -44,5 +44,5 @@ Watch the class: [Distributive and demonstrative pronouns](https://www.youtube.c
 - "Each of the boys **have**" is wrong — "each" is singular, so it must be "**has**".
 - "Neither…nor" follows the **rule of proximity**: "Neither the boys nor their father **is** coming"; "Neither the father nor the boys **are** coming."
 - "Both of them **is**" is wrong — "both" is always plural.
-- "These kind of books" is wrong — write "**This kind** of books" or "these **kinds** of books".
+- "These kind of books" is wrong — write "**this kind of book**" or "**these kinds of books**".
 - "The weather here is better than **it** in Delhi" is wrong — use "**that**", because "it" would mean the same weather, not a comparable one.

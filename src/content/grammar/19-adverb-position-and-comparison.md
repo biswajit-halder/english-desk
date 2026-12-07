@@ -21,7 +21,7 @@ Watch the class: [Adverb — adverb complete, position and comparison](https://w
 - Adverbs of **frequency** come before the main verb and after the auxiliary: "She **often** calls", "She **has often** called."
 - A sentence adverb like "however", "therefore", "moreover" comes at the **start** of the sentence and is followed by a comma.
 - "**Only**" is placed next to the element it focuses: "**Only he** knew the truth" (only he knew it) versus "He **only** knew the truth" (he did nothing else).
-- With "linking verbs", the adverb follows the verb: "She looked **happy**", "The flowers smell **sweet**."
+- After a **linking verb**, use an **adjective**, not an adverb: "She looked **happy**", "The flowers smell **sweet**."
 
 ## Comparing adverbs
 
@@ -31,7 +31,7 @@ Watch the class: [Adverb — adverb complete, position and comparison](https://w
 - Irregular adverbs: **well/better/best**, **badly/worse/worst**, **far/farther or further/farthest or furthest**, **late/later/latest**.
 - Equal comparison uses "**as … as**": "She runs **as fast as** her brother."
 - Unequal comparison uses "**more … than**": "He works **more carefully than** I do."
-- With adverbs, "**less**" takes a positive adjective and "**little**" takes the comparative: "a **little** known writer", "**less** often", "**less** known".
+- "**Less**" modifies adjectives and adverbs ("**less** often", "**less** known"); "**little**" can modify a participle ("a **little-known** writer").
 - "**The more … the more …**" links two comparisons: "The more you practise, the better you speak."
 
 ## Adverbs that are easily confused
@@ -54,9 +54,9 @@ Watch the class: [Adverb — adverb complete, position and comparison](https://w
 
 ## Exam traps
 
-- "He runs **faster than** me" is wrong — "than **I** do" (subjunctive) or "than **me**" in speech; in exams use "than I do".
+- "He runs **faster than me**" is common in speech, but exams prefer "**faster than I do**".
 - "She sings **beautiful**" is wrong — "**beautifully**".
-- "This is **more easier**" is wrong — "**easier**" or "**more easy**".
+- "This is **more easier**" is wrong — write "**easier**".
 - "He worked **harder than I do**" — with a past-tense verb, the comparison normally matches tense: "than I did".
 - "**Enough** tall" is wrong — "**tall enough**".
 - Never write "**most faster**".

@@ -17,7 +17,7 @@ Watch the class: [Noun — gender, case and possession](https://www.youtube.com/
 - **Feminine** nouns name females: "girl", "queen", "mother", "lioness", "actress", "bride".
 - **Common** nouns apply to either sex: "child", "student", "teacher", "doctor", "friend", "cousin", "parent", "baby".
 - **Neuter** nouns name things without sex: "table", "book", "city", "pencil".
-- The feminine is usually formed by adding **-ess** (host/hostess, actor/actress), or by changing the ending: **-o → -a** (hero/heroine), or by an entirely different word: "**king/queen**", "**bull/cow**", "**horse/mare**", "**cock/hen**", "**father/mother**".
+- The feminine is usually formed by adding **-ess** (host/hostess, actor/actress), by changing the ending (**hero → heroine**), or by an entirely different word: "**king/queen**", "**bull/cow**", "**horse/mare**", "**cock/hen**", "**father/mother**".
 - Modern English prefers the **common form**: "author", "chairperson", "firefighter", "waiter/waitress → server".
 - Gender also drives **pronoun reference**: a pronoun must match the noun it replaces in gender and number.
 
@@ -50,7 +50,7 @@ Watch the class: [Noun — gender, case and possession](https://www.youtube.com/
 ## Exam traps
 
 - "**The boys's** bags" is wrong — "the boys' bags".
-- "**The boy's** mothers" is wrong — a plural subject takes "**'s**" only if it is a proper name: "**Ravi's** parents".
+- "**The boy's mothers**" is wrong — "**the boy's mother**" (one) or "**the boys' mothers**" (several).
 - "**Women's** college" is correct; "**womens** college" is not.
 - "The **king's** and **queen's** palace" — the shared palace belongs to both; the repeated form is "the king's and the queen's palaces".
 - "**Ramesh's** and **Suresh's** books" is correct when different books are meant.

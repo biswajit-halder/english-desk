@@ -36,7 +36,7 @@ Watch the fourth basics class: [Basics of English grammar — part 4](https://ww
 - The **subjective (nominative) case** is used for the subject: "**He** came."
 - The **objective (accusative) case** is used for the object of a verb or preposition: "I saw **him**"; "between you and **me**".
 - The **possessive case** shows ownership: "Riya's book", "the boys' hostel", "my pen".
-- Personal pronouns change form across all three: "I / me / my", "we / us / our", "they / them / their", "he / him / his", "she / her / her".
+- Personal pronouns change form across all three: "I / me / my", "we / us / our", "they / them / their", "he / him / his", "she / her / hers".
 - **Who** is subjective, **whom** is objective, **whose** is possessive.
 - A pronoun after "than" or "as" takes the case that completes the hidden clause: "He is taller than **I** (am tall)" — but modern usage often prefers "than me" in speech.
 

@@ -52,7 +52,7 @@ Watch the class: [Preposition — preposition complete, fix prepositions](https:
 - "accuse **of**", "remind **of**", "inform **of**", "warn **of**", "boast **of**", "think **of**", "care **about**", "worried **about**", "consist **of**".
 - "apologise **for**", "account **for**", "hope **for**", "wait **for**", "search **for**", "prepare **for**", "pay **for**", "blame **for**", "repent **for**".
 - "apply **for**" (a post), "apply **to**" (a place or a person), "appeal **to**", "belong **to**", "attach **to**", "attend **to**".
-- "marry **without**" — but "married **to**": "She is married **to** an engineer."
+- "**Marry**" takes no preposition ("She **married** an engineer"); the adjective is "**married to**" ("She is **married to** an engineer").
 
 ## Prepositions that are easily mixed up
 
