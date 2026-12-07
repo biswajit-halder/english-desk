@@ -30,7 +30,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const contentRoot = join(root, "src", "content");
 const outFile = join(root, "src", "content.generated.ts");
 
-const SUBJECT_ORDER = ["start-here", "grammar", "error-detection", "passage-drills"];
+const SUBJECT_ORDER = ["start-here", "grammar", "error-detection", "passage-drills", "practice"];
 
 const FRONT_MATTER = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?/;
 

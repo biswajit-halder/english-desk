@@ -32,6 +32,7 @@ const EXPECTED_COUNT = {
   grammar: 39,
   "error-detection": 2,
   "passage-drills": 4,
+  practice: 6,
 };
 
 const problems = [];

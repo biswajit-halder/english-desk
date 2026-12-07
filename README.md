@@ -21,9 +21,10 @@ Study features:
 
 ## Study map
 
-51 chapters across 4 subjects and 19 topics, built from the 49 concept and strategy classes of the
+57 chapters across 5 subjects and 23 topics, built from the 49 concept and strategy classes of the
 course. The chapterwise and miscellaneous practice lectures are folded into the **Exam traps** section of
-the topic they belong to, so no rule is left without its traps.
+the topic they belong to, and the **Practice** subject turns those drills into in-site question banks with
+worked answers, so every rule has both a trap and a test.
 
 ### Practice videos
 
@@ -83,6 +84,17 @@ cloze test) show no card.
 
 1. Para Jumbles — finding the first sentence; linking and elimination
 2. Cloze Test — strategy and context; vocabulary and grammar cues
+
+### Practice — 6 chapters
+
+1. **Error Spotting** (3) — agreement and tense; articles and prepositions; pronouns and conjunctions
+2. **Sentence Improvement** (1) — twelve rewrites with the reason each one wins
+3. **Passage Practice** (1) — six collocation blanks and four para-jumble chains
+4. **Mixed Practice** (1) — fifteen untagged questions modelled on the miscellaneous lectures
+
+Every grammar and passage topic links straight to the drills that test it (`Try it:` on topic and chapter
+pages). The chapters are question banks with answers and one-line explanations — this is the missing step
+between reading a rule and ticking it as revised.
 
 ## Routes
 

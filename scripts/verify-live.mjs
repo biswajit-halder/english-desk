@@ -111,6 +111,12 @@ await probe("/api/progress", 200, [["revised", "revised"]], { headers: { "x-devi
 await probe("/grammar/pronouns", 200, [
   ["practice card", "Practice videos"],
   ["practice link", "watch?v=Y5s9vhZYJtc"],
+  ["in-site drills", "Mixed error drills"],
+]);
+await probe("/practice", 200, [["practice subject", "Error Spotting"]]);
+await probe("/practice/error-spotting/error-spotting-agreement-and-tense", 200, [
+  ["worked answers", "<table>"],
+  ["drill body", "list of items"],
 ]);
 await probe("/grammar/pronouns/personal-and-reflexive-pronouns", 200, [
   ["practice link", "watch?v=Y5s9vhZYJtc"],

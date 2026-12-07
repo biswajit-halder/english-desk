@@ -23,8 +23,8 @@ Watch the third basics class: [Basics of English grammar — part 3](https://www
 
 - A **noun phrase** works as a noun: "The tall player in blue".
 - A **verb phrase** contains the verb and its auxiliaries: "has been working".
-- An **adjective phrase** modifies a noun: "full of doubt".
-- An **adverb phrase** modifies a verb: "with great care".
+- An **adjective phrase** (adjectival phrase) modifies a noun: "full of doubt".
+- An **adverb phrase** (adverbial phrase) modifies a verb: "with great care".
 - A **prepositional phrase** begins with a preposition and ends with its object: "under the bridge".
 - An **infinitive phrase** begins with "to" plus a verb: "to finish early" — "to finish" is non-finite, so this is still a phrase.
 - A **participial phrase** begins with a participle: "Standing near the gate, he waved."
@@ -34,8 +34,8 @@ Watch the third basics class: [Basics of English grammar — part 3](https://www
 - A **main (independent) clause** can stand alone: "The train was late."
 - A **subordinate (dependent) clause** depends on the main clause: "because the train was late".
 - A **noun clause** does the job of a noun: "I know **that he came**" — it is the object of "know".
-- An **adjective clause** (relative clause) modifies a noun: "the boy **who won the prize**".
-- An **adverb clause** gives time, reason, condition or contrast: "when he arrived", "if it rains", "though he tried".
+- An **adjective clause** (adjectival clause, relative clause) modifies a noun: "the boy **who won the prize**".
+- An **adverb clause** (adverbial clause) gives time, reason, condition or contrast: "when he arrived", "if it rains", "though he tried".
 - A **coordinate clause** is joined to another by "and", "but" or "or" and is independent in its own right.
 
 ## Joining clauses correctly

@@ -10,6 +10,7 @@ import { CSS } from "./styles";
 import type { Section } from "./render";
 import {
   FREE_PRACTICE_PLAYLIST,
+  drillsFor,
   playlistUrl,
   practiceFor,
   watchUrl,
@@ -498,6 +499,13 @@ export function topicPage(options: {
 </section>`
     : "";
 
+  const drills = drillsFor(options.topicSlug);
+  const drillsLine = drills.length
+    ? `<p class="practice-line"><strong>Try it:</strong> ${drills
+        .map((drill) => `<a href="${esc(drill.href)}">${esc(drill.title)}</a>`)
+        .join(" · ")}</p>`
+    : "";
+
   const content = `
 <header class="hero compact"><div class="in">
   <nav class="crumbs"><a href="/">Home</a><span class="sep">›</span><a href="/${options.subject.slug}">${esc(options.subject.title)}</a><span class="sep">›</span><span>${esc(options.topicTitle)}</span></nav>
@@ -509,6 +517,7 @@ export function topicPage(options: {
   ${searchForm()}
   ${cards}
   ${practiceBlock}
+  ${drillsLine}
 </div></main>`;
 
   return layout({
@@ -565,6 +574,12 @@ ${section.html}
         )
         .join(" · ")}</p>`
     : "";
+  const drills = drillsFor(options.topicSlug);
+  const drillsLine = drills.length
+    ? `<p class="practice-line"><strong>Try it:</strong> ${drills
+        .map((drill) => `<a href="${esc(drill.href)}">${esc(drill.title)}</a>`)
+        .join(" · ")}</p>`
+    : "";
 
   const content = `
 <header class="hero compact"><div class="in">
@@ -587,6 +602,7 @@ ${section.html}
     <button class="btn sm" data-rev-btn data-key="${esc(options.key)}">Mark as revised</button>
   </div>
   ${practiceLine}
+  ${drillsLine}
   ${options.lead}
   ${sections}
   <nav class="pagenav">${prev}${next}</nav>

@@ -55,7 +55,10 @@ async function get(path, init) {
 const home = await get("/");
 check("home returns 200", home.response.status === 200, String(home.response.status));
 check("home has title", home.text.includes("<title>English Desk"));
-check("home lists subjects", home.text.includes("Start Here") && home.text.includes("Passage Drills"));
+check(
+  "home lists subjects",
+  home.text.includes("Start Here") && home.text.includes("Passage Drills") && home.text.includes("Practice"),
+);
 check("home has search form", home.text.includes('action="/search"'));
 check(
   "home brands as English Desk",
@@ -75,6 +78,23 @@ check("topic lists practice videos", topic.text.includes("Practice videos"));
 check(
   "practice link points at the practice class",
   topic.text.includes("youtube.com/watch?v=Y5s9vhZYJtc"),
+);
+check(
+  "topic links to in-site drills",
+  topic.text.includes("Try it:") && topic.text.includes("Mixed error drills"),
+);
+
+const practiceIndex = await get("/practice");
+check("practice subject returns 200", practiceIndex.response.status === 200);
+check("practice subject lists topics", practiceIndex.text.includes("Error Spotting"));
+const drillTopic = await get("/practice/error-spotting");
+check("drill topic returns 200", drillTopic.response.status === 200);
+check("drill topic lists chapters", drillTopic.text.includes("Agreement and Tense"));
+const drill = await get("/practice/error-spotting/error-spotting-agreement-and-tense");
+check("drill chapter returns 200", drill.response.status === 200);
+check(
+  "drill chapter has worked answers",
+  drill.text.includes("<table>") && drill.text.includes("list of items"),
 );
 
 const topicWithoutPractice = await get("/grammar/voice");

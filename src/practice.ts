@@ -86,3 +86,61 @@ export function playlistUrl(listId: string, index?: number): string {
   const base = `https://www.youtube.com/playlist?list=${listId}`;
   return index ? `${base}&index=${index}` : base;
 }
+
+export interface DrillLink {
+  href: string;
+  title: string;
+}
+
+const AGREEMENT_TENSE: DrillLink = {
+  href: "/practice/error-spotting/error-spotting-agreement-and-tense",
+  title: "Agreement & tense drills",
+};
+const ARTICLES_PREPOSITIONS: DrillLink = {
+  href: "/practice/error-spotting/error-spotting-articles-and-prepositions",
+  title: "Articles & preposition drills",
+};
+const PRONOUNS_CONJUNCTIONS: DrillLink = {
+  href: "/practice/error-spotting/error-spotting-pronouns-and-conjunctions",
+  title: "Pronoun & conjunction drills",
+};
+const SENTENCE_IMPROVEMENT: DrillLink = {
+  href: "/practice/sentence-improvement/sentence-improvement-drills",
+  title: "Sentence improvement drills",
+};
+const PASSAGE_DRILLS: DrillLink = {
+  href: "/practice/passage-practice/cloze-and-para-jumble-drills",
+  title: "Cloze & para jumble drills",
+};
+const MIXED_DRILLS: DrillLink = {
+  href: "/practice/mixed-practice/mixed-error-drills",
+  title: "Mixed error drills",
+};
+
+/** In-site question drills that test the rules of each topic. */
+const DRILLS_FOR: Record<string, DrillLink[]> = {
+  strategy: [MIXED_DRILLS],
+  "grammar-basics": [MIXED_DRILLS],
+  pronouns: [PRONOUNS_CONJUNCTIONS, MIXED_DRILLS],
+  adjectives: [SENTENCE_IMPROVEMENT, MIXED_DRILLS],
+  nouns: [AGREEMENT_TENSE, MIXED_DRILLS],
+  verbs: [SENTENCE_IMPROVEMENT, MIXED_DRILLS],
+  "subject-verb-agreement": [AGREEMENT_TENSE, MIXED_DRILLS],
+  adverbs: [SENTENCE_IMPROVEMENT, MIXED_DRILLS],
+  tenses: [AGREEMENT_TENSE, SENTENCE_IMPROVEMENT],
+  conjunctions: [PRONOUNS_CONJUNCTIONS],
+  articles: [ARTICLES_PREPOSITIONS],
+  prepositions: [ARTICLES_PREPOSITIONS],
+  "advanced-verbs": [SENTENCE_IMPROVEMENT, MIXED_DRILLS],
+  conditionals: [AGREEMENT_TENSE],
+  voice: [SENTENCE_IMPROVEMENT],
+  narration: [SENTENCE_IMPROVEMENT, MIXED_DRILLS],
+  "error-patterns": [AGREEMENT_TENSE, ARTICLES_PREPOSITIONS, PRONOUNS_CONJUNCTIONS, MIXED_DRILLS],
+  "para-jumbles": [PASSAGE_DRILLS],
+  "cloze-test": [PASSAGE_DRILLS],
+};
+
+/** The question drills for a topic, or an empty list when it has none. */
+export function drillsFor(topicSlug: string): DrillLink[] {
+  return DRILLS_FOR[topicSlug] ?? [];
+}

@@ -67,6 +67,14 @@ const SUBJECTS: Subject[] = [
     accent: "#6a4a8c",
     ready: true,
   },
+  {
+    slug: "practice",
+    title: "Practice",
+    subtitle: "Error spotting and sentence improvement drills with answers",
+    icon: "🎯",
+    accent: "#8a5a1f",
+    ready: true,
+  },
 ];
 
 // ---------------------------------------------------------------------------
