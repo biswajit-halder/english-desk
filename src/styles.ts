@@ -355,6 +355,19 @@ tbody tr:nth-child(even) td{background:var(--surface2)}
 .empty .big{font-size:2.4rem;margin-bottom:10px}
 .empty h3{color:var(--fg);margin:0 0 6px;font:700 1.2rem/1.3 var(--font-head)}
 
+/* ---------- scroll to top ---------- */
+.to-top{position:fixed;right:22px;bottom:22px;z-index:35;display:grid;place-items:center;
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--accent);
+  background:var(--surface);color:var(--accent);cursor:pointer;box-shadow:var(--shadow);
+  font:700 1.15rem/1 ui-sans-serif,system-ui,sans-serif;
+  transition:transform .16s ease,background .16s ease,color .16s ease}
+.to-top[hidden]{display:none}
+.to-top:hover{background:var(--accent);color:var(--accentInk);transform:translateY(-2px)}
+.to-top:active{transform:translateY(0)}
+@media (max-width:640px){
+  .to-top{right:14px;bottom:14px;width:40px;height:40px}
+}
+
 /* ---------- footer ---------- */
 .footer{border-top:3px double var(--line2);margin-top:48px;padding:22px 0 8px;color:var(--mut);font-size:.8rem;
   display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;
@@ -393,7 +406,7 @@ tbody tr:nth-child(even) td{background:var(--surface2)}
 body.skim .sec-body li,body.skim .sec-body p{color:transparent!important}
 body.skim .sec-body strong{color:var(--rose)!important}
 body.skim .sec-body table,body.skim .sec-body td,body.skim .sec-body th{opacity:.3}
-body.focus .topbar,body.focus .sidebar,body.focus .footer,body.focus .toc,body.focus .toolbar,body.focus .hero{display:none!important}
+body.focus .topbar,body.focus .sidebar,body.focus .footer,body.focus .toc,body.focus .toolbar,body.focus .hero,body.focus .to-top{display:none!important}
 body.focus main{max-width:900px;padding-top:24px}
 .icon-btn[aria-pressed=true]{background:var(--accentSoft);color:var(--accent);border-color:var(--accent)}
 .overlay{position:fixed;inset:0;z-index:40;background:#17231dd1;display:grid;place-items:center;padding:20px;backdrop-filter:blur(4px)}

@@ -69,6 +69,7 @@ check("home cross-links GK Desk", home.text.includes("gk-desk.pages.dev"));
 check("home loads the mint/slate fonts", home.text.includes("Atkinson+Hyperlegible"));
 check("home has the slate theme toggle", home.text.includes("Switch to slate theme"));
 check("home has no old paper theme", !home.text.includes("Charter,"));
+check("home has the scroll-to-top button", home.text.includes('id="to-top"') && home.text.includes("Scroll to top"));
 
 const index = await get("/grammar");
 check("subject index returns 200", index.response.status === 200);
@@ -128,6 +129,7 @@ check("chapter renders tables", chapterWithTable.text.includes("<table>"));
 check("chapter escapes html", !chapter.text.includes("<script>alert"));
 check("front matter is stripped", !chapter.text.includes("topicSlug:") && !chapter.text.includes("topicOrder:"));
 check("bold becomes strong", chapter.text.includes("<strong>"));
+check("chapter page has the scroll-to-top button", chapter.text.includes('id="to-top"'));
 
 const search = await get("/search?q=reflexive");
 check("search returns 200", search.response.status === 200);

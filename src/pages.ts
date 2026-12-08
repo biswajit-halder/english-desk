@@ -85,6 +85,22 @@ export const CLIENT_SCRIPT = `
     onScroll();
   }
 
+  // ---- scroll to top ----
+  var toTopBtn = document.getElementById('to-top');
+  function updateToTop() {
+    if (!toTopBtn) return;
+    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+    toTopBtn.hidden = !!document.querySelector('#recall-modal') || document.body.classList.contains('focus') || y < 400;
+  }
+  if (toTopBtn) {
+    window.addEventListener('scroll', updateToTop, { passive: true });
+    toTopBtn.onclick = function () {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    };
+    updateToTop();
+  }
+
   // ---- expand / collapse all ----
   document.querySelectorAll('[data-act]').forEach(function (btn) {
     btn.onclick = function () {
@@ -248,6 +264,7 @@ export const CLIENT_SCRIPT = `
       if (btn) btn.setAttribute('aria-pressed', String(view[k]));
     });
     try { localStorage.setItem('view', JSON.stringify(view)); } catch (e) {}
+    if (typeof updateToTop === 'function') updateToTop();
   }
   syncView();
   ['skim', 'large', 'focus'].forEach(function (k) {
@@ -264,7 +281,7 @@ export const CLIENT_SCRIPT = `
     }
     if (e.key === 'Escape') {
       var modal = document.getElementById('recall-modal');
-      if (modal) { modal.remove(); return; }
+      if (modal) { modal.remove(); updateToTop(); return; }
       if (view.focus) { view.focus = false; syncView(); }
     }
   });
@@ -293,6 +310,7 @@ export const CLIENT_SCRIPT = `
         + '<button class="btn sm" id="recall-next">Next \\u2192</button>'
         + '</div></section>';
       document.body.appendChild(wrap);
+      updateToTop();
       var front = wrap.querySelector('#recall-front');
       var back = wrap.querySelector('#recall-back');
       var pos = wrap.querySelector('#recall-pos');
@@ -306,8 +324,8 @@ export const CLIENT_SCRIPT = `
         wrap.querySelector('#recall-reveal').textContent = revealed ? 'Hide' : 'Reveal';
       }
       show();
-      wrap.querySelector('#recall-close').onclick = function () { wrap.remove(); };
-      wrap.onclick = function (e) { if (e.target === wrap) wrap.remove(); };
+      wrap.querySelector('#recall-close').onclick = function () { wrap.remove(); updateToTop(); };
+      wrap.onclick = function (e) { if (e.target === wrap) { wrap.remove(); updateToTop(); } };
       wrap.querySelector('#recall-reveal').onclick = function () { revealed = !revealed; show(); };
       wrap.querySelector('#recall-prev').onclick = function () { i = (i - 1 + items.length) % items.length; revealed = false; show(); };
       wrap.querySelector('#recall-next').onclick = function () { i = (i + 1) % items.length; revealed = false; show(); };
@@ -352,6 +370,7 @@ export function layout({ title, description, content, bodyClass }: LayoutOptions
   <button class="icon-btn" id="theme-toggle" aria-label="Switch to slate theme" title="Switch to slate theme">☾</button>
 </header>
 ${content}
+<button class="to-top" id="to-top" aria-label="Scroll to top" title="Scroll to top" hidden>↑</button>
 <footer class="footer wrap">
   <span>ENGLISH DESK · BUILT FOR SSC CGL REVISION</span>
   <span>Progress saved to Cloudflare KV · ${esc(String(new Date().getFullYear()))}</span>

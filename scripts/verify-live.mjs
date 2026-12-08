@@ -103,6 +103,7 @@ await probeAbsent("/", "GK<b>DESK</b>");
 await probe("/", 200, [
   ["mint/slate fonts", "Atkinson+Hyperlegible"],
   ["theme toggle", "Switch to slate theme"],
+  ["scroll to top", 'id="to-top"'],
 ]);
 await probeAbsent("/", "Charter,");
 for (const subject of subjectSet) {
@@ -125,6 +126,7 @@ await probe("/practice/error-spotting/error-spotting-agreement-and-tense", 200, 
 ]);
 await probe("/grammar/pronouns/personal-and-reflexive-pronouns", 200, [
   ["practice link", "watch?v=Y5s9vhZYJtc"],
+  ["scroll to top", 'id="to-top"'],
 ]);
 await probe("/grammar/voice", 200, [["no practice card", "voice"]]);
 
