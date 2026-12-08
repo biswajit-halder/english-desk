@@ -18,7 +18,7 @@ Study features:
 - **Skim mode** (high-yield facts only), **focus mode** (hide the chrome) and a **mint / slate** theme
   toggle in the top bar; the first visit follows the OS preference, and the choice persists in localStorage.
 - Press `/` to jump to search.
-- A floating **scroll-to-top** button appears on every page once you scroll past 400 px; it hides itself in
+- A floating **scroll-to-top** button appears on every page once you scroll past 320 px; it hides itself in
   focus mode and while the recall cards are open.
 
 ## Study map

@@ -356,14 +356,15 @@ tbody tr:nth-child(even) td{background:var(--surface2)}
 .empty h3{color:var(--fg);margin:0 0 6px;font:700 1.2rem/1.3 var(--font-head)}
 
 /* ---------- scroll to top ---------- */
-.to-top{position:fixed;right:22px;bottom:22px;z-index:35;display:grid;place-items:center;
-  width:44px;height:44px;border-radius:50%;border:1px solid var(--accent);
-  background:var(--surface);color:var(--accent);cursor:pointer;box-shadow:var(--shadow);
-  font:700 1.15rem/1 ui-sans-serif,system-ui,sans-serif;
-  transition:transform .16s ease,background .16s ease,color .16s ease}
-.to-top[hidden]{display:none}
-.to-top:hover{background:var(--accent);color:var(--accentInk);transform:translateY(-2px)}
-.to-top:active{transform:translateY(0)}
+.to-top{position:fixed;right:20px;bottom:20px;z-index:40;width:44px;height:44px;border-radius:50%;
+  display:grid;place-items:center;padding:0;cursor:pointer;
+  font:700 1.1rem/1 ui-sans-serif,system-ui,sans-serif;
+  color:var(--accentInk);background:var(--accent);border:1px solid var(--accent);
+  box-shadow:var(--shadow);opacity:0;transform:translateY(10px) scale(.9);pointer-events:none;
+  transition:opacity .18s ease,transform .18s ease,background .14s ease}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:var(--accent2);border-color:var(--accent2)}
+.to-top:active{transform:scale(.94)}
 @media (max-width:640px){
   .to-top{right:14px;bottom:14px;width:40px;height:40px}
 }

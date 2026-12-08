@@ -70,6 +70,7 @@ check("home loads the mint/slate fonts", home.text.includes("Atkinson+Hyperlegib
 check("home has the slate theme toggle", home.text.includes("Switch to slate theme"));
 check("home has no old paper theme", !home.text.includes("Charter,"));
 check("home has the scroll-to-top button", home.text.includes('id="to-top"') && home.text.includes("Scroll to top"));
+check("scroll-to-top starts hidden from the tab order", home.text.includes('id="to-top"') && home.text.includes('aria-hidden="true" tabindex="-1"'));
 
 const index = await get("/grammar");
 check("subject index returns 200", index.response.status === 200);
