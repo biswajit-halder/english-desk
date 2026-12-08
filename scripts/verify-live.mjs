@@ -100,6 +100,11 @@ await probe("/", 200, [
   ["tag pill", "SSC CGL · ENGLISH"],
 ]);
 await probeAbsent("/", "GK<b>DESK</b>");
+await probe("/", 200, [
+  ["mint/slate fonts", "Atkinson+Hyperlegible"],
+  ["theme toggle", "Switch to slate theme"],
+]);
+await probeAbsent("/", "Charter,");
 for (const subject of subjectSet) {
   await probe(`/${subject}`, 200, [["subject index", subject]]);
 }

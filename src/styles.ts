@@ -1,62 +1,70 @@
 /**
  * The whole design system in one place.
  *
- * "Paper & ink": the site reads like a printed revision booklet. Warm paper
- * surfaces, ink-black text, terracotta and saffron accents, and a serif set
- * for reading with a sans for interface chrome.
+ * Two reading themes, each with its own font and key-term treatment:
+ *   - mint  — light, Atkinson Hyperlegible sans, terms set in soft green chips
+ *   - slate — dark, Inter sans, terms set in an amber colour
  *
- * Light and dark palettes are declared once each and injected into the two
- * selectors that need them, so the two themes can never drift apart.
- * The default follows the OS; a manual override is applied by setting
- * `data-theme` on <html> (see the theme toggle in the client script).
+ * Palettes are declared once each and injected into the selectors that need
+ * them, so the two themes can never drift apart. The default follows the OS;
+ * a manual override is stored by setting `data-theme` on <html> (see the
+ * theme toggle in the client script).
  */
 
-const LIGHT = {
-  bg: "#f5f1e7",
-  bg2: "#ece5d6",
-  surface: "#fffdf8",
-  surface2: "#faf5ea",
-  fg: "#211e19",
-  fg2: "#4c463c",
-  mut: "#867e6e",
-  line: "#e0d8c6",
-  line2: "#c9bfa9",
-  accent: "#b4462c",
-  accent2: "#c98a1e",
-  accentSoft: "#f8e9df",
-  accentInk: "#fffdf8",
-  ok: "#4a7c46",
-  okSoft: "#e6f0e1",
+const MINT = {
+  bg: "#f1f6f3",
+  bg2: "#e6f0ea",
+  surface: "#ffffff",
+  surface2: "#f7faf8",
+  fg: "#23312c",
+  fg2: "#465c53",
+  mut: "#62756d",
+  line: "#d3e0d9",
+  line2: "#bcd0c5",
+  accent: "#0f766e",
+  accent2: "#128577",
+  accentSoft: "#dcf2ea",
+  accentInk: "#ffffff",
+  ok: "#2f7d5b",
+  okSoft: "#e2f2e9",
   warn: "#a2611b",
   warnSoft: "#fbeedb",
   rose: "#a3384f",
   roseSoft: "#f8e5e9",
-  hl: "#fbe083",
-  shadow: "0 1px 2px rgba(60,48,28,.05), 0 10px 26px rgba(60,48,28,.07)",
-  shadowSm: "0 1px 2px rgba(60,48,28,.06)",
+  chip: "#dcf2ea",
+  "font-body": '"Atkinson Hyperlegible",Inter,system-ui,-apple-system,"Segoe UI",sans-serif',
+  "font-head": '"Atkinson Hyperlegible",Inter,system-ui,sans-serif',
+  "font-size": "18px",
+  "line-height": "1.7",
+  shadow: "0 1px 2px rgba(35,49,44,.05), 0 10px 26px rgba(35,49,44,.07)",
+  shadowSm: "0 1px 2px rgba(35,49,44,.06)",
 };
 
-const DARK = {
-  bg: "#171410",
-  bg2: "#1f1b16",
-  surface: "#211d17",
-  surface2: "#27221b",
-  fg: "#f1ebdd",
-  fg2: "#cec5b4",
-  mut: "#a09783",
-  line: "#332d24",
-  line2: "#473f33",
-  accent: "#e07a58",
-  accent2: "#e3b054",
-  accentSoft: "#3a251c",
-  accentInk: "#1a1512",
+const SLATE = {
+  bg: "#1b2029",
+  bg2: "#161b23",
+  surface: "#232a35",
+  surface2: "#29313d",
+  fg: "#d5dae3",
+  fg2: "#b2bcca",
+  mut: "#8d96a6",
+  line: "#343c4a",
+  line2: "#48515f",
+  accent: "#f2b96b",
+  accent2: "#e8a74f",
+  accentSoft: "rgba(242,185,107,.16)",
+  accentInk: "#1b2029",
   ok: "#87c47e",
   okSoft: "#1e2c1b",
   warn: "#e0a95c",
   warnSoft: "#33260f",
   rose: "#e0899c",
   roseSoft: "#331a21",
-  hl: "rgba(251,224,131,.32)",
+  chip: "rgba(242,185,107,.16)",
+  "font-body": "Inter,system-ui,-apple-system,\"Segoe UI\",sans-serif",
+  "font-head": "Inter,system-ui,sans-serif",
+  "font-size": "17px",
+  "line-height": "1.75",
   shadow: "0 1px 2px rgba(0,0,0,.4), 0 12px 30px rgba(0,0,0,.4)",
   shadowSm: "0 1px 2px rgba(0,0,0,.35)",
 };
@@ -69,15 +77,15 @@ const vars = (palette: Record<string, string>) =>
 export const CSS = `
 :root{
   color-scheme:light;
-  ${vars(LIGHT)}
+  ${vars(MINT)}
 }
-html[data-theme="dark"]{color-scheme:dark;${vars(DARK)}}
+html[data-theme="slate"]{color-scheme:dark;${vars(SLATE)}}
 
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{
   margin:0;background:var(--bg);color:var(--fg);
-  font:18px/1.72 Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,ui-serif,serif;
+  font:var(--font-size)/var(--line-height) var(--font-body);
   -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
 }
 img{max-width:100%}
@@ -102,7 +110,7 @@ a{color:var(--accent)}
   color:var(--fg);text-decoration:none;font-family:ui-sans-serif,system-ui,sans-serif;font-size:.78rem;
   text-transform:uppercase}
 .brand-mark{display:grid;place-items:center;width:27px;height:27px;border-radius:5px;color:var(--accentInk);
-  background:var(--accent);font:700 1rem/1 Charter,Georgia,serif;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+  background:var(--accent);font:700 1rem/1 var(--font-head);box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
 .brand span b{font-weight:500;color:var(--mut)}
 .topbar .spacer{flex:1}
 .tag-pill{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
@@ -120,7 +128,7 @@ a{color:var(--accent)}
     linear-gradient(180deg,var(--bg2),var(--bg));
   padding:40px 16px 30px}
 .hero .in{max-width:1080px;margin:0 auto}
-.hero h1{font:700 clamp(2rem,5.6vw,3.1rem)/1.12 Charter,"Bitstream Charter",Cambria,Georgia,serif;
+.hero h1{font:700 clamp(2rem,5.6vw,3.1rem)/1.12 var(--font-head);
   margin:.45rem 0 .55rem;letter-spacing:-.015em}
 .hero.compact h1{font-size:clamp(1.7rem,4.4vw,2.4rem);margin-bottom:.4rem}
 .hero p{margin:0;opacity:.82;max-width:58ch;color:var(--fg2);font-size:1.02rem}
@@ -172,7 +180,7 @@ main{position:relative;z-index:1}
 .tile:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--line2)}
 .tile .ico{align-self:flex-start;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;
   background:var(--surface2);border:1px solid var(--line);font-size:1.4rem;line-height:1;margin-bottom:auto}
-.tile strong{font:700 1.3rem/1.25 Charter,Georgia,serif;margin-top:16px;letter-spacing:-.005em}
+.tile strong{font:700 1.3rem/1.25 var(--font-head);margin-top:16px;letter-spacing:-.005em}
 .tile small{color:var(--mut);font-size:.86rem;margin-top:3px;font-family:ui-sans-serif,system-ui,sans-serif}
 .tile .tag{align-self:flex-start;margin-top:12px;background:var(--surface2);border:1px solid var(--line);
   border-radius:3px;padding:2px 10px;font-size:.72rem;font-weight:700;color:var(--mut);
@@ -186,12 +194,12 @@ main{position:relative;z-index:1}
   border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);margin:0 0 30px}
 .stat{padding:16px 18px;border-right:1px solid var(--line)}
 .stat:last-child{border-right:0}
-.stat b{display:block;font:700 1.9rem/1.05 Charter,Georgia,serif;color:var(--accent)}
+.stat b{display:block;font:700 1.9rem/1.05 var(--font-head);color:var(--accent)}
 .stat span{font-size:.76rem;color:var(--mut);font-weight:700;letter-spacing:.11em;text-transform:uppercase;
   font-family:ui-sans-serif,system-ui,sans-serif}
 
 /* ---------- section headings ---------- */
-.h2{font:700 1.35rem/1.25 Charter,Georgia,serif;margin:38px 0 14px;letter-spacing:-.005em;
+.h2{font:700 1.35rem/1.25 var(--font-head);margin:38px 0 14px;letter-spacing:-.005em;
   display:flex;align-items:center;gap:12px}
 .h2::after{content:"";flex:1;height:0;border-top:1px solid var(--line2)}
 .muted{color:var(--mut)}
@@ -205,7 +213,7 @@ main{position:relative;z-index:1}
 .topic-card .row{display:flex;align-items:center;gap:14px}
 .topic-card .num{flex:none;display:grid;place-items:center;min-width:30px;height:30px;border-radius:3px;
   background:var(--accentSoft);color:var(--accent);font:800 .85rem/1 ui-sans-serif,system-ui,sans-serif}
-.topic-card strong{font:700 1.14rem/1.35 Charter,Georgia,serif}
+.topic-card strong{font:700 1.14rem/1.35 var(--font-head)}
 .topic-card small{display:block;color:var(--mut);font-size:.85rem;margin-top:2px;
   font-family:ui-sans-serif,system-ui,sans-serif}
 .topic-card .arrow{margin-left:auto;color:var(--line2);font-size:1.1rem;transition:transform .14s ease}
@@ -219,7 +227,7 @@ main{position:relative;z-index:1}
 .chapter-card .num{flex:none;display:grid;place-items:center;min-width:30px;height:30px;border-radius:3px;
   background:var(--accentSoft);color:var(--accent);font:800 .82rem/1 ui-sans-serif,system-ui,sans-serif}
 .chapter-card .meta{min-width:0;flex:1}
-.chapter-card strong{display:block;font:700 1.05rem/1.4 Charter,Georgia,serif}
+.chapter-card strong{display:block;font:700 1.05rem/1.4 var(--font-head)}
 .chapter-card small{display:block;color:var(--mut);font-size:.82rem;margin-top:2px;
   font-family:ui-sans-serif,system-ui,sans-serif}
 .chapter-card .arts{flex:none;font-size:.72rem;font-weight:700;color:var(--mut);border:1px solid var(--line);
@@ -247,7 +255,7 @@ main{position:relative;z-index:1}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 22px;
   font-family:ui-sans-serif,system-ui,sans-serif}
 
-/* ---------- practice classes ---------- */
+/* ---------- practice classes and question drills ---------- */
 .practice-line{margin:0 0 18px;font-size:.9rem;color:var(--fg2);
   font-family:ui-sans-serif,system-ui,sans-serif}
 .practice-line strong{color:var(--mut);font-size:.72rem;font-weight:800;letter-spacing:.12em;
@@ -275,7 +283,7 @@ main{position:relative;z-index:1}
 details.sec{background:var(--surface);border:1px solid var(--line);
   border-left:3px solid hsl(var(--h) 58% 46%);border-radius:5px;margin:0 0 12px;
   box-shadow:var(--shadowSm);overflow:hidden}
-details.sec>summary{cursor:pointer;padding:15px 18px;font:700 1.12rem/1.38 Charter,Georgia,serif;
+details.sec>summary{cursor:pointer;padding:15px 18px;font:700 1.12rem/1.38 var(--font-head);
   list-style:none;display:flex;align-items:center;gap:13px}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";color:hsl(var(--h) 52% 42%);font:400 1.45rem/1 ui-sans-serif,system-ui;
@@ -292,9 +300,16 @@ details.trap{border-left-color:var(--warn);background:linear-gradient(180deg,var
 details.trap>summary::after{color:var(--warn)}
 details.trap>summary .n{background:var(--warn)}
 
-.sec-body strong,.hit mark,.hl{background:linear-gradient(transparent 55%,var(--hl) 55%);color:inherit;
-  font-weight:700;padding:0 .06em}
-.sec-body h3{font:700 1.05rem/1.45 Charter,Georgia,serif;margin:22px 0 8px}
+/* Key terms: mint uses soft chips, slate uses an amber colour. Neither uses
+   the old highlighter-band background or extra-heavy bold weight. */
+.sec-body strong,.hit mark,.hl{color:inherit;font-weight:inherit}
+:root .sec-body strong,:root .hit mark,:root .hl,
+html[data-theme="mint"] .sec-body strong,html[data-theme="mint"] .hit mark,html[data-theme="mint"] .hl{
+  background:var(--chip);padding:.05em .38em;border-radius:5px;font-weight:400;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+html[data-theme="slate"] .sec-body strong,html[data-theme="slate"] .hit mark,html[data-theme="slate"] .hl{
+  color:var(--accent);background:transparent;font-weight:500}
+.sec-body h3{font:700 1.05rem/1.45 var(--font-head);margin:22px 0 8px}
 .sec-body h4{font:700 .96rem/1.45 ui-sans-serif,system-ui,sans-serif;margin:18px 0 6px;color:var(--fg2);
   letter-spacing:.01em}
 .sec-body ul,.sec-body ol{padding-left:1.3rem;margin:.55rem 0}
@@ -323,7 +338,7 @@ tbody tr:nth-child(even) td{background:var(--surface2)}
 .pagenav a:hover{border-color:var(--accent);background:var(--accentSoft)}
 .pagenav .dir{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);
   font-family:ui-sans-serif,system-ui,sans-serif}
-.pagenav strong{display:block;font:700 1.02rem/1.4 Charter,Georgia,serif;margin-top:4px}
+.pagenav strong{display:block;font:700 1.02rem/1.4 var(--font-head);margin-top:4px}
 .pagenav .next{text-align:right}
 
 /* ---------- search results ---------- */
@@ -333,12 +348,12 @@ tbody tr:nth-child(even) td{background:var(--surface2)}
 .hit .path{font-size:.75rem;color:var(--mut);margin-bottom:5px;letter-spacing:.03em;
   font-family:ui-sans-serif,system-ui,sans-serif;text-transform:uppercase;font-weight:700}
 .hit .snippet{margin-top:6px;color:var(--fg2);font-size:.95rem}
-.hit mark{background:linear-gradient(transparent 55%,var(--hl) 55%);color:inherit;padding:0 .1em}
+.hit mark{padding:0 .05em}
 
 /* ---------- empty ---------- */
 .empty{text-align:center;padding:56px 20px;color:var(--mut)}
 .empty .big{font-size:2.4rem;margin-bottom:10px}
-.empty h3{color:var(--fg);margin:0 0 6px;font:700 1.2rem/1.3 Charter,Georgia,serif}
+.empty h3{color:var(--fg);margin:0 0 6px;font:700 1.2rem/1.3 var(--font-head)}
 
 /* ---------- footer ---------- */
 .footer{border-top:3px double var(--line2);margin-top:48px;padding:22px 0 8px;color:var(--mut);font-size:.8rem;
@@ -378,8 +393,6 @@ tbody tr:nth-child(even) td{background:var(--surface2)}
 body.skim .sec-body li,body.skim .sec-body p{color:transparent!important}
 body.skim .sec-body strong{color:var(--rose)!important}
 body.skim .sec-body table,body.skim .sec-body td,body.skim .sec-body th{opacity:.3}
-body.large{font-size:18px}
-body.large .sec-body li,body.large .sec-body p{font-size:15px}
 body.focus .topbar,body.focus .sidebar,body.focus .footer,body.focus .toc,body.focus .toolbar,body.focus .hero{display:none!important}
 body.focus main{max-width:900px;padding-top:24px}
 .icon-btn[aria-pressed=true]{background:var(--accentSoft);color:var(--accent);border-color:var(--accent)}
@@ -387,7 +400,7 @@ body.focus main{max-width:900px;padding-top:24px}
 .overlay[hidden]{display:none}
 .modal{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:6px;width:min(560px,100%);padding:32px 34px;box-shadow:var(--shadow)}
 .close-button{position:absolute;right:12px;top:8px;border:0;background:none;color:var(--mut);font-size:26px;cursor:pointer}
-.recall-modal h2{font:600 1.7rem/1.3 Charter,Georgia,serif;color:var(--fg);margin:0 0 18px}
+.recall-modal h2{font:600 1.7rem/1.3 var(--font-head);color:var(--fg);margin:0 0 18px}
 .recall-back{background:var(--bg2);border-left:3px solid var(--rose);padding:14px 16px;font-size:.95rem;color:var(--fg)}
 .flash-controls{display:flex;gap:8px;justify-content:space-between;margin-top:20px;flex-wrap:wrap}
 `;

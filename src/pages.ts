@@ -50,19 +50,26 @@ export const CLIENT_SCRIPT = `
     }
   }
 
-  // ---- theme: light by default, dark one click away ----
+  // ---- theme: mint (light) and slate (dark), one click apart ----
   var stored = null;
   try { stored = localStorage.getItem('theme'); } catch (e) {}
   var toggle = document.getElementById('theme-toggle');
+  var valid = { mint: 1, slate: 1 };
   function applyTheme(theme) {
+    if (!valid[theme]) theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'slate' : 'mint';
     root.setAttribute('data-theme', theme);
     try { localStorage.setItem('theme', theme); } catch (e) {}
-    if (toggle) toggle.textContent = theme === 'dark' ? '\\u2600' : '\\u263E';
+    var next = theme === 'slate' ? 'mint' : 'slate';
+    if (toggle) {
+      toggle.textContent = theme === 'slate' ? '\\u2600' : '\\u263E';
+      toggle.setAttribute('aria-label', 'Switch to ' + next + ' theme');
+      toggle.setAttribute('title', 'Switch to ' + next + ' theme');
+    }
   }
-  applyTheme(stored === 'dark' ? 'dark' : 'light');
+  applyTheme(stored);
   if (toggle) {
     toggle.onclick = function () {
-      applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+      applyTheme(root.getAttribute('data-theme') === 'slate' ? 'mint' : 'slate');
     };
   }
 
@@ -324,11 +331,14 @@ export function layout({ title, description, content, bodyClass }: LayoutOptions
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<meta name="theme-color" content="#5b3df5">
+<meta name="theme-color" content="#0f766e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%235b3df5'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' font-weight='700' fill='white' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f766e'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial,sans-serif' font-weight='700' fill='white' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
 <style>${CSS}</style>
 </head>
 <body${bodyClass ? ` class="${esc(bodyClass)}"` : ""}>
@@ -339,7 +349,7 @@ export function layout({ title, description, content, bodyClass }: LayoutOptions
   <span class="spacer"></span>
   <span class="tag-pill">SSC CGL · ENGLISH</span>
   <button class="icon-btn" id="skim-toggle" aria-label="Skim mode — bold facts only" title="Skim mode — bold facts only">◉</button>
-  <button class="icon-btn" id="theme-toggle" aria-label="Switch between light and dark mode" title="Switch between light and dark mode">☾</button>
+  <button class="icon-btn" id="theme-toggle" aria-label="Switch to slate theme" title="Switch to slate theme">☾</button>
 </header>
 ${content}
 <footer class="footer wrap">

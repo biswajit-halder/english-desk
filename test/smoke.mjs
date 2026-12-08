@@ -66,6 +66,9 @@ check(
 );
 check("home has no GK Desk branding", !home.text.includes("GK<b>DESK</b>"));
 check("home cross-links GK Desk", home.text.includes("gk-desk.pages.dev"));
+check("home loads the mint/slate fonts", home.text.includes("Atkinson+Hyperlegible"));
+check("home has the slate theme toggle", home.text.includes("Switch to slate theme"));
+check("home has no old paper theme", !home.text.includes("Charter,"));
 
 const index = await get("/grammar");
 check("subject index returns 200", index.response.status === 200);

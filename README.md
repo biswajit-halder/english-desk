@@ -15,8 +15,8 @@ Study features:
   lists what is due, and the chapter header shows the next review date.
 - **Recall cards**: the chapter toolbar turns the Quick recall points into prompt/reveal cards for active
   recall.
-- **Skim mode** (bold high-yield facts only), **focus mode** (hide the chrome) and a text-size toggle in
-  the top bar; preferences persist in localStorage.
+- **Skim mode** (high-yield facts only), **focus mode** (hide the chrome) and a **mint / slate** theme
+  toggle in the top bar; the first visit follows the OS preference, and the choice persists in localStorage.
 - Press `/` to jump to search.
 
 ## Study map
@@ -115,7 +115,7 @@ src/
   index.ts              router, search index, KV progress API
   pages.ts              HTML page shells and the client script
   render.ts             markdown -> HTML, collapsible sections
-  styles.ts             the whole design system, light and dark
+  styles.ts             the whole design system — mint and slate reading themes
   practice.ts           the course's practice classes, keyed by topic slug
   content.generated.ts  generated manifest — do not edit by hand
   content/<subject>/*.md one file per chapter
