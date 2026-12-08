@@ -61,6 +61,6 @@ Watch the class: [Voice — passive in all tenses](https://www.youtube.com/watch
 - "The letter **was written** yesterday by him" is correct; "**was wrote**" is never right.
 - "The work **is being done**" is the present continuous passive; "**is been done**" is not a form.
 - "He was **made to wait**" is correct; "He was **made waiting**" is wrong.
-- "The book **is written by** me" is wrong — "The book **was written by** me" (or "is being written").
+- "The book **is written by** me" is odd for a finished book — "**was written by** me"; for action happening now, "**is being written by** me".
 - "They **let** him escape" → "He **was allowed to escape**", not "He **was let to escape**" in formal exams.
 - "**It is said that** he is honest" → "He **is said to be** honest"; for a past state: "He **is said to have been** honest."

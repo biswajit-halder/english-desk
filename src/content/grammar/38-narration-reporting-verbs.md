@@ -46,7 +46,7 @@ Watch the class: [Narration — reporting verbs](https://www.youtube.com/watch?v
 - "**Accused**" takes "of": "He accused the driver of negligence."
 - "**Charged**" takes "with": "He was charged with theft."
 - "**Criticised**" takes "for": "She criticised the plan for being impractical."
-- "**Mocked**" shows ridicule: "He mocked the idea in public."
+- "**Mocked**" shows ridicule: "He mocked my suggestion in public."
 
 ## Quick recall
 

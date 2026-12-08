@@ -32,11 +32,11 @@ Watch the class: [Subject verb agreement — sub verb](https://www.youtube.com/w
 - "Neither the teacher nor the students **were** informed."
 - "Either he or they **are** right."
 
-## "As…as", "so…as", "with", "along with"
+## "As well as", "along with", "together with"
 
-- With "**as…as**" and "**so…as**" the verb agrees with the **first** subject: "The manager, as well as his assistants, **is** absent."
-- "**As well as**, **along with**, **together with**, **besides**, **apart from**, **in addition to**, **including**" do not change the number of the subject: "The teacher, along with her students, **is** going."
+- With "**as well as**", "**along with**", "**together with**", "**besides**", "**apart from**", "**in addition to**" and "**including**" the verb agrees with the **first** subject: "The manager, as well as his assistants, **is** absent."
 - The phrase is a distraction; strip it away and read the real subject.
+- In "**as … as**" and "**so … as**" comparisons the verb simply agrees with the subject of the sentence: "Ravi is as tall **as** Shyam."
 
 ## Distributive and collective subjects
 

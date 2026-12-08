@@ -71,8 +71,8 @@ The first practice lecture of the set: [Miscellaneous error practice — lecture
 
 ## Exam traps
 
-- In an error-detection question, only **one** part is wrong; if you find two, you have misread the question.
-- "The three boys helped **each other**" is wrong — "**one another**" is for more than two.
-- "**Because of** his carelessness, he failed" is wrong — "**Because** he was careless, he failed."
+- In an error-detection question only **one** underlined part is wrong — but scan all four before answering, because the error is not always in the middle.
+- "The three boys helped **each other**" is wrong in traditional exam usage — "**one another**" is the form examiners expect for more than two.
+- "**Because of** his carelessness" on its own is a fragment — it needs a main clause: "He failed **because of** his carelessness."
 - "No sooner **had** he spoken **when** the bell rang" is wrong — "**than**".
 - "He **can not** come" is normally marked wrong — write "**cannot**".

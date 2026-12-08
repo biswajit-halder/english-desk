@@ -14,12 +14,12 @@ Watch the class: [Complete adjective — position and order](https://www.youtube
 ## The order of adjectives
 
 - When several adjectives describe one noun, English fixes their sequence.
-- The standard sequence is: **opinion → size → physical quality → shape → age → colour → origin → material → type → purpose**.
+- The standard sequence is: **opinion → size → age → shape → colour → origin → material → type → purpose**.
 - Memory hook: **OSASCOMP** — Opinion, Size, Age, Shape, Colour, Origin, Material, Purpose.
 - Example: "a **lovely** (opinion) **big** (size) **old** (age) **rectangular** (shape) **brown** (colour) **Indian** (origin) **wooden** (material) **eating** (purpose) **table**."
 - Determiners come **before** the sequence: "**a** lovely big old table", "**the** lovely big old table".
 - Possessives, demonstratives and numerals also come before it: "**my** lovely big old table", "**these** lovely big old tables".
-- Adjectives of **type and purpose** come last: "a **wooden** table", "a **swimming** pool", "a **time** table".
+- Adjectives of **type and purpose** come last: "a **dining** table", "a **swimming** pool", "a **railway** station".
 
 ## Fixed positions
 
@@ -49,8 +49,8 @@ Watch the class: [Complete adjective — position and order](https://www.youtube
 
 ## Exam traps
 
-- "a **big black old wooden** car" breaks the order — "black" (colour) comes before "old" (age).
-- "a **new pair** of shoes" — "pair" is the head noun and "of shoes" completes it.
+- "a **big black old wooden** car" breaks the order — "old" (age) comes before "black" (colour): write "a **big old black wooden** car".
+- "a **new pair** of shoes" is correct — "pair" is the head noun and "of shoes" completes it.
 - "**the** both boys" is wrong; use "both the boys" or "the two boys".
 - "**enough small**" is wrong — "**small enough**".
 - Never write "**more older**" or "**the most tallest**" — one comparative, one superlative.

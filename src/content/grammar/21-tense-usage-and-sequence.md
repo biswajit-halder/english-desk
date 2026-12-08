@@ -32,9 +32,9 @@ Watch the class: [Tense — tense complete, usage and sequence](https://www.yout
 
 - A past tense in the reporting clause normally shifts the reported tense back: "He said he **was** tired" (reported "I am tired").
 - The shift applies to simple tenses, continuous tenses and modals: "She said she **was working**"; "He said he **would come**."
-- **Perfect tenses** do not shift: "She said she **had finished**."
+- The **past perfect** does not shift: "She said she **had finished**."
 - The **past perfect** stays as it is: "She said she **had left** the day before."
-- The **future perfect** becomes the **past perfect**: "He said he **would have finished** by then."
+- The **future perfect** becomes the **reported future perfect**: "He said he **would have finished** by then."
 - A fact that is still true does not shift: "He said the earth **goes** round the sun"; "He said water **boils** at 100°C."
 - "**Will**" becomes "**would**" in reported speech, while "**would**" stays "**would**": "He said he **would** come."
 
@@ -51,9 +51,10 @@ Watch the class: [Tense — tense complete, usage and sequence](https://www.yout
 
 - Time expressions decide the tense before the meaning does.
 - Time clauses with when/while/before/after take the present simple for the future.
-- Past reporting verb shifts simple and continuous tenses, not perfect tenses.
+- Past reporting verb shifts simple and continuous tenses, not the past perfect.
 - Universal truths never shift.
 - First, second and third conditional patterns: present+will, past+would, had+would have.
+- "Will have done" becomes "would have done"; "had done" stays "had done".
 
 ## Exam traps
 

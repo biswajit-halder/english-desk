@@ -44,7 +44,8 @@ Watch the class: [Subject verb agreement — tricky subjects](https://www.youtub
 - "**The majority of**" generally takes a plural verb in Indian exam usage: "The majority of the students **were** happy."
 - "**A pair of**" + plural noun → singular verb: "A pair of shoes **was** lying there."
 - "**A kind of**" + noun → singular verb: "A kind of bird **is** about to land."
-- "**A majority**" alone takes a plural verb in British usage; follow the surrounding context.
+- "**A majority**" on its own is normally **singular** (one group): "A majority **is** needed to change the schedule."
+- "**The majority**" on its own can be singular (the group as one unit) or plural (the members): "The majority **is** willing to listen" / "The majority **are** waiting outside."
 
 ## Quick recall
 

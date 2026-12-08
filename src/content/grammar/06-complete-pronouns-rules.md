@@ -20,7 +20,7 @@ Watch the consolidation class: [Complete pronoun — pronoun concepts](https://w
 | Reflexive | myself, himself, themselves | Subject and object are the same |
 | Demonstrative | this, that, these, those | Number agreement and distance |
 | Distributive | each, every, either, neither, both | Singular or plural verb |
-| Indefinite | anyone, someone, nobody, everything | Singular verb and formal tone |
+| Indefinite | anyone, someone, nobody, everything | Singular verb; no plural reference |
 | Relative | who, whom, which, that, what, whose | Antecedent and comma rules |
 | Interrogative | who, what, which, whose | Question form and case |
 
@@ -53,5 +53,6 @@ Watch the consolidation class: [Complete pronoun — pronoun concepts](https://w
 - "Every one" (two words) refers to people or things and can be followed by "of"; "everyone" (one word) cannot: "**Every one** of them came."
 - "Any one" means any single person or thing; "anyone" means whoever: "**Any one** of you can answer"; "**Anyone** can answer."
 - "No one" is a pronoun; "none" can be followed by "of": "**None** of the answers was right."
-- "One another" is for more than two; "each other" is traditionally for two.
+- "One another" is traditionally used for more than two; "each other" for two.
 - "His" is both a possessive adjective and a possessive pronoun — do not write "his's".
+- "Every" takes a noun after it ("every student"); "everyone" stands alone.

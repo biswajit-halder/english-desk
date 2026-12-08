@@ -49,9 +49,9 @@ Watch the class: [Preposition — preposition complete, fix prepositions](https:
 
 - "agree **with**", "comply **with**", "consist **of**", "depend **on**", "insist **on**", "rely **on**", "concentrate **on**", "believe **in**", "participate **in**", "succeed **in**", "interfere **with**", "sympathise **with**", "cope **with**".
 - "refer **to**", "respond **to**", "object **to**", "contribute **to**", "attend **to**", "admit **to**", "allude **to**".
-- "accuse **of**", "remind **of**", "inform **of**", "warn **of**", "boast **of**", "think **of**", "care **about**", "worried **about**", "consist **of**".
+- "accuse **of**", "remind **of**", "inform **of**", "warn **of**", "boast **of**", "think **of**", "care **about**", "worried **about**".
 - "apologise **for**", "account **for**", "hope **for**", "wait **for**", "search **for**", "prepare **for**", "pay **for**", "blame **for**", "repent **for**".
-- "apply **for**" (a post), "apply **to**" (a place or a person), "appeal **to**", "belong **to**", "attach **to**", "attend **to**".
+- "apply **for**" (a post), "apply **to**" (a place or a person), "appeal **to**", "belong **to**", "attach **to**".
 - "**Marry**" takes no preposition ("She **married** an engineer"); the adjective is "**married to**" ("She is **married to** an engineer").
 
 ## Prepositions that are easily mixed up

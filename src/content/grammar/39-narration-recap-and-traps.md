@@ -31,7 +31,7 @@ Watch the class: [Narration — revision and traps](https://www.youtube.com/watc
 - Turning a command into "asked that I go" instead of "asked me **to go**".
 - Forgetting that "**do**" disappears: "He asked **whether I liked** it", not "whether I did like it".
 - Forgetting the **time-word change**: "tomorrow" → "the next day", "now" → "then", "ago" → "before".
-- Forgetting the **pronoun change** when the speaker reports his own words: "I" → "he/she".
+- Forgetting the **pronoun change** when one speaker reports another person's words: "I" → "he/she".
 - Shifting a **universal truth**: "He said that the earth **revolves** round the sun" stays as it is.
 - Using "**have**" for a perfect where "**had**" is needed: "He said that he **had finished**."
 - Changing the **tone**: a polite request must not become a blunt command.
@@ -51,4 +51,4 @@ Watch the class: [Narration — revision and traps](https://www.youtube.com/watc
 - "He said **me** that he was busy" is wrong — "He **told** me…".
 - "They said **we** have won" is wrong — "They said that **they had** won."
 - "He suggested **me** to help" is wrong — "suggested **that I help**" or "suggested **helping**".
-- "He said, '**I am** a doctor'" → "He said that **he was** a doctor" — a permanent fact usually shifts too.
+- "He said, '**I am** a doctor'" → "He said that **he is** a doctor" — a permanent fact stays as it is.

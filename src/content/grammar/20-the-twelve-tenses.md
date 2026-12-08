@@ -11,11 +11,11 @@ note: Every tense with its form, its time span and the signal words that fix it
 
 Watch the class: [Tense — tense complete](https://www.youtube.com/watch?v=kjEbB41iewo&list=PLmjlFv2tz6m8gwcYdblPgESeR7vFiu4zX&index=38).
 
-## The four tenses, three aspects
+## The three tenses, four aspects
 
-- There are four **tenses**: present, past, future, future-in-past.
-- Each tense has three **aspects**: simple, continuous (progressive) and perfect.
-- The **future** also has a perfect continuous form, giving twelve commonly taught forms.
+- There are three **tenses**: present, past and future.
+- Each tense has four **aspects**: simple, continuous (progressive), perfect and perfect continuous.
+- Three tenses × four aspects = the **twelve** forms that every exam asks for.
 - The perfect aspect joins a past event to a present result: "He **has finished** the work."
 - The continuous aspect stresses that an action is **in progress** or was in progress at a moment.
 
@@ -58,7 +58,7 @@ Watch the class: [Tense — tense complete](https://www.youtube.com/watch?v=kjEb
 
 ## Quick recall
 
-- Four tenses × three aspects = twelve forms.
+- Three tenses × four aspects = twelve forms.
 - Present perfect links past to present; perfect continuous stresses duration.
 - "Since" and "for" point to perfect tenses.
 - "While" + continuous, "when" + simple.
@@ -70,4 +70,4 @@ Watch the class: [Tense — tense complete](https://www.youtube.com/watch?v=kjEb
 - "He **has gone** yesterday" is wrong — a finished past time takes the past simple: "He **went** yesterday."
 - "**Since** last year" needs a present perfect, not a past perfect.
 - "I **will have finished** by tomorrow" is correct; "I **will finish** by tomorrow" is acceptable but the perfect stresses completion.
-- Do not use the future continuous for a decision: "I **will be meeting** her" is odd for a fixed plan — "I **will meet** her" is better.
+- Do not use the future continuous for a sudden decision: "I **will meet** her" is the decision, while "I **will be meeting** her" reads as an earlier arrangement.

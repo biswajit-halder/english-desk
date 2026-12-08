@@ -17,7 +17,7 @@ Watch the class: [Pronoun — reflexive pronoun](https://www.youtube.com/watch?v
 |---|---|---|---|---|---|
 | First singular | I | me | my | mine | myself |
 | Second singular | you | you | your | yours | yourself |
-| Third singular | he / she / it | him / her / it | his / her / its | his / hers / — | himself / herself / itself |
+| Third singular | he / she / it | him / her / it | his / her / its | his / hers / (no form) | himself / herself / itself |
 | First plural | we | us | our | ours | ourselves |
 | Second plural | you | you | your | yours | yourselves |
 | Third plural | they | them | their | theirs | themselves |
@@ -28,6 +28,7 @@ Watch the class: [Pronoun — reflexive pronoun](https://www.youtube.com/watch?v
 - A **possessive adjective** is followed by a noun: "**My** book", "**Their** house".
 - A **possessive pronoun** stands alone: "This book is **mine**", "The house is **theirs**".
 - "Its" is the possessive adjective; **"it's" is a contraction of "it is"** and is never possessive.
+- English has **no possessive pronoun for "it"** — "its" works only as a possessive adjective before a noun.
 
 ## Reflexive pronouns
 

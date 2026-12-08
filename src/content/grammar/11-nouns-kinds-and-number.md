@@ -62,5 +62,4 @@ Watch the class: [Noun — complete noun, noun chapter](https://www.youtube.com/
 - "He gave me **many** advices" is wrong — "much advice" or "several pieces of advice".
 - "A **sheeps**" is wrong — "a sheep"; the plural is also "sheep".
 - "The **staffs** of the hospital" is wrong in the collective sense — "the staff".
-- "Both **the boys**" is right; "**the both boys**" is never right.
 - "**Peoples**" is wrong for ordinary people; "peoples" means nations or ethnic groups.

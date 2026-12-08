@@ -132,6 +132,80 @@ check("front matter is stripped", !chapter.text.includes("topicSlug:") && !chapt
 check("bold becomes strong", chapter.text.includes("<strong>"));
 check("chapter page has the scroll-to-top button", chapter.text.includes('id="to-top"'));
 
+// --- fact-checked grammar rules must not drift back --------------------------
+// These lock in the corrections from the grammar content audit. If a rule is
+// ever rewritten, update this block in the same commit.
+
+const rulePages = {
+  adjectives: "/grammar/adjectives/position-and-order-of-adjectives",
+  tenses: "/grammar/tenses/the-twelve-tenses",
+  sequence: "/grammar/tenses/tense-usage-and-sequence",
+  narrationPronouns: "/grammar/narration/narration-pronouns-and-time",
+  narrationTense: "/grammar/narration/narration-tense-backshifting",
+  narrationRecap: "/grammar/narration/narration-recap-and-traps",
+  agreement: "/grammar/subject-verb-agreement/subject-verb-agreement-tricky-subjects",
+  narrationQuestions: "/grammar/narration/narration-questions-and-commands",
+};
+const ruleText = {};
+for (const [key, path] of Object.entries(rulePages)) {
+  ruleText[key] = (await get(path)).text;
+}
+// Strip the markup so the assertions can match the prose the reader sees.
+const NAMED_ENTITIES = { quot: 34, amp: 38, apos: 39, lt: 60, gt: 62, nbsp: 32 };
+const plain = (s) =>
+  s
+    .replace(/<[^>]+>/g, "")
+    .replace(/&(#x?[0-9a-f]+|[a-z]+);/gi, (match, code) => {
+      if (code[0] === "#") {
+        const hex = code[1] === "x" || code[1] === "X";
+        const n = parseInt(code.slice(hex ? 2 : 1), hex ? 16 : 10);
+        return Number.isFinite(n) ? String.fromCharCode(n) : match;
+      }
+      const point = NAMED_ENTITIES[code.toLowerCase()];
+      return point === undefined ? match : String.fromCharCode(point);
+    })
+    .replace(/\s+/g, " ");
+
+check(
+  "adjective order is opinion-size-age-shape (OSASCOMP)",
+  plain(ruleText.adjectives).includes("opinion → size → age → shape → colour") &&
+    !plain(ruleText.adjectives).includes("size → physical quality → shape → age"),
+);
+check(
+  "the twelve tenses are three tenses times four aspects",
+  plain(ruleText.tenses).includes("Three tenses × four aspects") &&
+    !plain(ruleText.tenses).includes("Four tenses × three aspects"),
+);
+check(
+  "future perfect reports as 'would have done', not 'had done'",
+  plain(ruleText.sequence).includes("would have finished") &&
+    !plain(ruleText.sequence).includes("future perfect becomes the past perfect"),
+);
+check(
+  "a third-person 'I' becomes 'he/she' only when another person's words are reported",
+  plain(ruleText.narrationPronouns).includes("one speaker reports another person's words") &&
+    plain(ruleText.narrationPronouns).includes('reports his own words, "I" stays "I"'),
+);
+check(
+  "the past perfect does not shift",
+  plain(ruleText.narrationTense).includes("The past perfect does not shift") &&
+    !plain(ruleText.narrationTense).includes("Perfect tenses do not shift"),
+);
+check(
+  "a permanent fact does not shift in reported speech",
+  plain(ruleText.narrationRecap).includes("He said that he is a doctor") &&
+    !plain(ruleText.narrationRecap).includes("He said that he was a doctor"),
+);
+check(
+  "'a majority' on its own is singular",
+  plain(ruleText.agreement).includes('"A majority" on its own is normally singular'),
+);
+check(
+  "negative commands keep 'not' after 'to'",
+  plain(ruleText.narrationQuestions).includes("not to go") &&
+    !plain(ruleText.narrationQuestions).includes("not to be angry"),
+);
+
 const search = await get("/search?q=reflexive");
 check("search returns 200", search.response.status === 200);
 check("search finds reflexive", search.text.includes("Pronoun") || search.text.includes("pronoun"));

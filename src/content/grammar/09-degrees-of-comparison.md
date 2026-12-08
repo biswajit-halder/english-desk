@@ -44,7 +44,7 @@ Watch the class: [Complete adjective — degrees of comparison](https://www.yout
 - Equal comparison uses "**as … as**": "He is **as tall as** his father."
 - Negative equal comparison uses "**not as … as / not so … as**": "He is **not so tall as** his father."
 - Unequal comparison uses "**more … than**" or the comparative form with "than": "He is **more intelligent than** his brother."
-- After a negative, prefer "**not as … as**": "It is not as cold as yesterday."
+- With a negative, use "**not as … as**" rather than "not so … as": "It is not as cold as yesterday."
 - Two comparatives can be paired with "**the … the**": "The more you practise, the better you get."
 
 ## Traps in comparatives
@@ -53,7 +53,7 @@ Watch the class: [Complete adjective — degrees of comparison](https://www.yout
 - Use "**fewer**" for countable and "**less**" for uncountable: "**fewer** mistakes, **less** time".
 - Use "**latest**" for time and "**last**" for sequence: "the **latest** news", "the **last** train".
 - "**Farther**" is for physical distance; "**further**" also covers additional time or extent: "further discussion".
-- Latent comparison: "**Nothing is better than** a good night's sleep."
+- Latent comparison: the second term is left out — "Ram is taller (than Shyam)."
 
 ## Quick recall
 

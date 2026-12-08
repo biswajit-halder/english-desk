@@ -33,6 +33,7 @@ Watch the class: [Verb — complete verb, gerund and infinitive](https://www.you
 - "He **decided** to leave" — not "decided leaving".
 - "They **agreed** to meet" — but "They **agreed** on a date" uses a preposition.
 - "**Would like**" takes an infinitive ("I would like **to meet** you"), while "**like**" can take a gerund ("I like **meeting** you").
+- "**Prefer**" takes either an infinitive ("I prefer **to walk**") or a gerund ("I prefer **walking**") — never both together.
 
 ## Verbs that change their meaning
 

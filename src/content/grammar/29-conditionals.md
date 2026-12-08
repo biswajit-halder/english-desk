@@ -29,7 +29,7 @@ Watch the class: [Conditionals](https://www.youtube.com/watch?v=sR9rB_8FdFY&list
 ## Mixed conditionals
 
 - **Unreal cause, real result**: "If I **had** studied medicine, I **would be** a doctor now."
-- A mixed conditional can pair an unreal present with an unreal past: "**If she were more careful, she would have passed**."
+- A mixed conditional can pair an **unreal present** condition with an **unreal past** result: "**If she were more careful, she would have passed**."
 - A mixed conditional joins a past condition with a present result: "If I **had** taken that job, I **would be living** in Delhi now."
 - "**If**" clauses may be in the past and the main clause in the present, or the other way round, but the time reference must be clear.
 

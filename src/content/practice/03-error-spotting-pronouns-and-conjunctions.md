@@ -19,7 +19,7 @@ The connector mistakes come straight from the practice classes: [Conjunction pra
 | 2 | **Who** did you invite? | **Whom** did you invite? | The object of "invite" takes the objective form. |
 | 3 | The boys lost **his** books. | The boys lost **their** books. | A pronoun agrees with its antecedent. |
 | 4 | Each student must bring **their** book. | Each student must bring **his or her** book. | The traditional exam answer uses a singular pronoun. |
-| 5 | The man **who** I met **him** is a doctor. | The man **who/whom** I met is a doctor. | The relative pronoun already stands for the object — drop "him". |
+| 5 | The man **who** I met **him** is a doctor. | The man **whom** I met is a doctor. | The relative pronoun already stands for the object — drop "him". |
 | 6 | **It's** leg was injured. | **Its** leg was injured. | "It's" means "it is"; the possessive has no apostrophe. |
 
 ## Find the error — conjunctions

@@ -19,7 +19,7 @@ Watch the class: [Adverb — adverb complete](https://www.youtube.com/watch?v=R1
 - "**Well**" is the adverb whose adjective is "good": "She sings **well**"; "She is a **good** singer."
 - "**Late**" is the adverb; "**lately**" means "recently": "He arrived late" but "I have not seen him lately."
 - "**Hard**" is the adverb; "**hardly**" means "scarcely": "He works hard" but "He hardly works."
-- Some "-ly" words are **adjectives**: "friendly", "lovely", "lonely", "silly", "cowardly", "daily", "early".
+- Some "-ly" words are **adjectives**: "friendly", "lovely", "lonely", "silly", "cowardly", "daily".
 - "**Daily**" can be both: "It is a daily routine" (adjective) and "It happens daily" (adverb).
 
 ## The types of adverbs
@@ -30,8 +30,8 @@ Watch the class: [Adverb — adverb complete](https://www.youtube.com/watch?v=R1
 - **Adverb of frequency** says how often: "He **always** tells the truth."
 - **Adverb of degree** says how much: "It is **very** cold."
 - **Adverb of affirmation or negation**: "She **certainly** agreed", "He **never** lies."
-- "**Therefore**" and "**consequently**" are sentence adverbs that link a result to a reason: "**Therefore**, we must act now."
-- **Sentence adverb** comments on the whole sentence: "**However**, he was right"; "**Therefore**, we must act now."
+- **Adverb of reason** links a result to its cause: "**Therefore**, we must act now."; "**Consequently**, the meeting was cancelled."
+- **Sentence adverb** comments on the whole sentence: "**However**, he was right"; "**Frankly**, I disagree."
 - Connectives such as "although", "because", "if" and "when" are **conjunctions**, not adverbs — they introduce a clause.
 
 ## Frequency adverbs and their place

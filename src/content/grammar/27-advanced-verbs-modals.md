@@ -14,7 +14,7 @@ Watch the class: [Advance verb — modals](https://www.youtube.com/watch?v=RF641
 ## The structural rules
 
 - A **modal** has **no third person -s**: "He **can** swim", not "He cans swim."
-- Modals have no "-s" and no infinitive; their past counterparts are "**could**", "**would**", "**might**" and "**should**".
+- Modals have no "-s" and no infinitive; their past counterparts are "**could**", "**would**", "**might**", "**should**" and "**ought to**".
 - A modal is followed by the **base form** of the verb, with **no "to"**: "She **will go**", not "will to go".
 - A modal in the negative takes **"not"**: "He **cannot** go" — not "cannot to go".
 - A modal question **inverts the modal and the subject**: "**Can** you help me?", never "Do you can help me?"

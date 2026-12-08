@@ -19,7 +19,7 @@ The superfluous practice class: [Superfluous practice](https://www.youtube.com/w
 - "unexpected **surprise**" → "surprise"; "completely **finished**" → "finished"; "absolutely **essential**" → "essential".
 - "joint **collaboration**" → "collaboration"; "unite **together**" → "unite"; "cooperate **together**" → "cooperate".
 - "enter **inside**" → "enter"; "exit **outside**" → "exit"; "**outside of** the house" → "outside the house".
-- "each and every" → "each"; "first and foremost" → "first"; "**all** and **whole**" → one of them.
+- "each and every" → "each"; "first and foremost" → "first"; "**null and void**" → "void".
 - "basic fundamentals" → "fundamentals"; "final outcome" → "outcome"; "brief summary" → "summary".
 - "repeat **again**" and "revert **back**" are the classic traps; also "ascend **up**", "descend **down**", "combine **together**".
 - "**Very unique**" and "**most perfect**" are wrong — an absolute adjective has no degrees; "**completely destroyed**" is fine.
@@ -86,7 +86,6 @@ The superfluous practice class: [Superfluous practice](https://www.youtube.com/w
 
 - "Very unique" is wrong; "unique" already means one of a kind.
 - "He gave me **more many** books" is wrong — "**many more** books".
-- "**Both** the boys" is right; "**the both boys**" is never right.
 - "**Each** of the students" is singular — "each … **has**".
 - "The team **were** playing well" is acceptable in British usage; follow the passage's own style.
 - "His **advise**" is wrong — "advice"; "He **advised** me."

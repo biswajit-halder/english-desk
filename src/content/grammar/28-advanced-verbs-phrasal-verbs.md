@@ -34,9 +34,9 @@ Watch the class: [Advance verb — phrasal verbs and verb patterns](https://www.
 |---|---|---|
 | **look** | see ("look at me") | search ("look for the key") |
 | **put** | place ("put it down") | delay ("put off the meeting") |
-| **turn** | rotate ("turn the wheel") | change ("turn it off") |
+| **turn** | rotate ("turn the wheel") | switch off ("turn it off") |
 | **run** | move fast ("run fast") | manage ("run a company") |
-| **take** | carry ("take it away") | understand ("take my meaning") |
+| **take** | carry ("take the bag") | understand ("take my meaning") |
 | **give** | provide ("give help") | surrender ("give up") |
 | **stand** | be located ("stand there") | endure ("stand the test") |
 | **break** | fracture ("break a glass") | interrupt ("break the silence") |
@@ -48,7 +48,7 @@ Watch the class: [Advance verb — phrasal verbs and verb patterns](https://www.
 - **cut down** (reduce), **stand by** (support), **take off** (leave the ground; also remove clothing), **put up with** (tolerate), **get along with** (have a good relationship).
 - **run out of** (exhaust a supply), **look up** (consult a dictionary), **look out** (be careful), **turn down** (reject; also reduce volume), **turn up** (arrive; also increase).
 - **pass away** (die), **give in** (yield), **set up** (establish), **lay off** (dismiss from work), **back up** (support), **break up** (end a relationship), **pick up** (collect; learn a habit).
-- **hand over** (deliver), **point out** (highlight), **rule out** (exclude), **work out** (resolve; exercise), **get over** (finish something), **carry on** (continue), **put up with**.
+- **hand over** (deliver), **point out** (highlight), **rule out** (exclude), **work out** (resolve; exercise), **carry on** (continue), **put off** (postpone; also discourage).
 
 ## Quick recall
 

@@ -25,7 +25,7 @@ Watch the class: [Narration — questions and commands](https://www.youtube.com/
 - A wh-question keeps its **wh-word** and becomes a statement: "Where do you live?" → "He asked **where I lived**."
 - The **subject** of a wh-question stays in front of the verb: "Who broke the window?" → "He asked **who had broken** the window."
 - If the wh-word is the **object**, the order becomes subject + verb + wh-word: "What did you buy?" → "He asked **what I had bought**."
-- The auxiliary "did" disappears and the verb returns to its base form: "Did you see him?" → "He asked **if/whether I had seen** him."
+- The auxiliary "did" disappears and the main verb takes the past form: "Did you see him?" → "He asked **if/whether I had seen** him."
 
 ## Commands and requests
 
@@ -56,4 +56,4 @@ Watch the class: [Narration — questions and commands](https://www.youtube.com/
 - "He asked **that where** I lived" is wrong — no "that" before a wh-word.
 - "He told **me to opened** the door" is wrong — "to **open**".
 - "He asked me **whether** did I agree" is wrong — "whether **I agreed**".
-- "He requested me **not to be** angry" is wrong — "not to **be**" is right; but "He warned me **not to go**" is right.
+- "He requested me **not to go**" is right — "not" comes after "to", never before it: "to not go" is wrong.

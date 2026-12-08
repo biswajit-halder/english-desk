@@ -35,10 +35,11 @@ Watch the class: [Verb — complete verb, verb chapter](https://www.youtube.com/
 
 - The **subject–verb agreement** rule picks the right form: singular subject takes **-s** ("She writes"), plural takes the base ("They write").
 - Only the **third person singular** changes: "write → writes"; "go → goes"; "study → studies"; "fix → fixes".
-- Verbs ending in **-o, -ch, -s, -x, -sh** add **-es**: "go → goes", "watch → watches".
+- Verbs ending in **-ch, -s, -x, -sh** add **-es**: "watch → watches", "pass → passes".
+- Verbs ending in **-o** usually add **-es** ("go → goes", "hero → heroes"), but some take only **-s** ("photo → photos", "piano → pianos").
 - Irregular verbs vary: "write → wrote → written", "see → saw → seen", but "bring → brought → brought".
 - Regular verbs take **-ed** for both past and participle: "walk → walked → walked"; irregular forms must be memorised: "take → took → taken".
-- An **auxiliary** helps form tense: "is", "am", "are", "was", "were", "has", "have", "had", "do", "does", "did", "will", "would", "can", "could", "may", "might", "must", "shall", "should".
+- An **auxiliary** helps form tense: "is", "am", "are", "was", "were", "has", "have", "had", "do", "does", "did", "will", "would", "can", "could", "may", "might", "must", "ought to", "shall", "should".
 
 ## Quick recall
 

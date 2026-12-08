@@ -25,7 +25,7 @@ Watch the class: [Narration — exclamations and wishes](https://www.youtube.com
 - "I wish you a **happy journey**" → "He **wished** me a happy journey."
 - "I wish I **were** rich" → "He **wished** he **were** rich." — the tense and the mood do not shift.
 - "I wish you **success**" → "He **wished** me success."
-- "**May** you be happy" → "He **wished/blessed** me happiness" or "He **prayed** that I might be happy."
+- "**May** you be happy" → "He **wished** me happiness" or "He **prayed** that I might be happy."
 - "**Long live** the king" → "He **wished** the king a long life."
 
 ## Courtesies and fixed expressions
@@ -40,7 +40,7 @@ Watch the class: [Narration — exclamations and wishes](https://www.youtube.com
 | How are you? | He **asked** how I was. |
 | Please come in. | He **requested/asked** me to come in. |
 | Do come. | He **requested/urged** me to come. |
-| Of course. | He **agreed** to it. |
+| Of course. | He **agreed** to the proposal. |
 | Never mind. | He **told** me not to worry. |
 
 - "**Thank you for** helping me" → "He **thanked** me **for helping** me."

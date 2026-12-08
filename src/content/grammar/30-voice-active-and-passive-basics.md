@@ -37,7 +37,7 @@ Watch the class: [Voice — active and passive](https://www.youtube.com/watch?v=
 - The **doer is obvious or unimportant**: "The prisoner was released yesterday."
 - The **action matters more than the agent**: "The bridge was built in 1954."
 - In **formal and scientific** writing: "The experiment was conducted by the team."
-- For **polite requests**: "Would you please close the door?" is softer than "Close the door."
+- For **polite requests** the active form is softened with a modal: "**Would** you please close the door?" rather than "Close the door."
 - To keep **focus on the receiver** while the agent is mentioned later: "The prize **was awarded** to her by the committee."
 - In **general statements** and rules: "Applications **must be submitted** before Friday."
 - In **news reporting** and reports of events: "The report **was released** on Monday."

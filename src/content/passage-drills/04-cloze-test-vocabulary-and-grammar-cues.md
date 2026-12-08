@@ -56,7 +56,7 @@ Watch the class: [Cloze Test — strategy for SSC exams](https://www.youtube.com
 ## Exam traps
 
 - Do not choose a word that repeats another word in the same sentence.
-- "Faced with" and "facing" are not interchangeable: "He was **faced with** a crisis"; "He was **facing** a crisis."
+- "**Faced with**" means confronted with a situation, often unexpectedly: "He was **faced with** a crisis." "**Facing**" means dealing with it at that moment: "He was **facing** a crisis."
 - "**Regarding**" and "**with regard to**" are formal; "**regarding**" is the safest single word.
 - A word may fit the blank and still be wrong if it **reverses** the sentence's logic.
 - Keep an eye on the **negative** — "no, not, hardly, rarely, seldom, without" change the meaning entirely.

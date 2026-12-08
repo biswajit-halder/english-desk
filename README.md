@@ -126,6 +126,8 @@ scripts/
   build-pages.mjs       bundles the site into dist/_worker.js for Pages
   bundle-test.mjs       single-file bundle for the smoke test
   validate-content.mjs  front matter, section and completeness checks
+  audit-content.mjs    mechanical sweep — duplicated sections, unbalanced
+                       quotes, repeated words, stray punctuation, placeholders
   verify-live.mjs       checks every route on the deployed Pages site
 test/render.test.mjs    markdown renderer unit tests
 test/smoke.mjs          route and rendering checks
@@ -136,9 +138,24 @@ test/smoke.mjs          route and rendering checks
 ```powershell
 npm install
 npm run dev        # local dev server
-npm test           # generate, validate and run the renderer and smoke tests
+npm test           # generate, validate, audit and run the renderer and smoke tests
 npm run typecheck  # tsc --noEmit
 ```
+
+## Content quality
+
+The chapter text is fact-checked, not just written. `npm test` runs three content
+gates before the code gates:
+
+1. **`npm run validate`** — front matter, one Quick recall per chapter, numbered
+   filenames, table separators, body length.
+2. **`npm run audit`** — a mechanical sweep for duplicated sections, unbalanced
+   quotes, repeated words, doubled punctuation and leftover placeholders.
+3. **`test/smoke.mjs`** — a block of assertions that pins the fact-checked rules
+   (adjective order, the tense grid, narration backshifting, reported agreement)
+   so a rewrite cannot silently undo a correction.
+
+When a rule changes, update the assertion in the same commit.
 
 ## Adding a chapter
 

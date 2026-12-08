@@ -40,14 +40,14 @@ Watch the class: [Complete adjective — adjective concepts](https://www.youtube
 | **-ful** | full of | useful, beautiful, careful |
 | **-less** | without | careless, hopeless, flawless |
 | **-ous / -ious** | full of | dangerous, famous, curious |
-| **-ive / -ious** | having the nature of | active, creative, precious |
+| **-ive / -ic** | having the nature of | active, creative, electric |
 | **-able / -ible** | can be | comfortable, flexible, edible |
 | **-al** | relating to | national, natural, musical |
 | **-ic** | relating to | historic, comic, electric |
 | **-ish** | somewhat like | foolish, childish, reddish |
 | **-y** | full of or having the quality of | rainy, dusty, noisy |
 | **-ly** | usually adverb, sometimes adjective | friendly, lovely, lonely |
-| **-ian / -ish** | from a place or person | Indian, Italian, Shakespearean |
+| **-ian / -ean / -ish** | from a place or person | Indian, Italian, Shakespearean |
 
 - Adjectives ending in **-ful** normally take **-fulness**: "careful → carefulness".
 - Adjectives ending in **-less** normally take **-lessness**: "careless → carelessness".
@@ -65,6 +65,6 @@ Watch the class: [Complete adjective — adjective concepts](https://www.youtube
 
 - "He is **alike** his brother" is wrong in formal English — "**like**" is correct: "He is like his brother."
 - "**Few** students came" = almost none; "**A few** students came" = some. Never swap them.
-- "The problem is **easier** to solve than that one" — use the comparative form, not "more easy".
+- "The problem is **more easy** to solve than that one" is wrong — write "**easier**".
 - "She is **more taller**" is wrong — write "**taller**", never both forms.
 - Do not use "**most**" before a noun in the sense of "very": "**most** intelligent students" is wrong; write "the **most** intelligent students".

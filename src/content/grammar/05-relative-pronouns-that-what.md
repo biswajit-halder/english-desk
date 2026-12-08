@@ -40,7 +40,7 @@ Watch the class: [Relative pronoun — that vs what](https://www.youtube.com/wat
 
 - That = needs a noun before it; what = brings its own noun.
 - "Everything that", "the only thing that", "the first that", "the best that".
-- "What" after a comma is wrong; "that" after a comma is wrong.
+- "What" after a comma is wrong as a relative pronoun; "that" after a comma is wrong too — use "which" or "who".
 - "What a…!" is exclamatory; "What did he say?" asks for information.
 - "All that he wants" or "What he wants" — never "all what he wants".
 

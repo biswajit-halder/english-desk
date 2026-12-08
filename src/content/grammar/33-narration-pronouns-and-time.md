@@ -14,7 +14,8 @@ Watch the class: [Narration — pronoun and time changes](https://www.youtube.co
 ## Changing the pronouns
 
 - A pronoun changes to match the **new speaker** and the person being addressed.
-- If the speaker reports **his own** words, "I" becomes "he/she" and "me" becomes "him/her": "I am tired" → "He said that **he** was tired."
+- When one speaker reports **another person's** words, that person's "I" becomes "he/she" and "me" becomes "him/her": "He said, 'I am tired'" → "He said that **he** was tired."
+- If the speaker reports **his own** words, "I" stays "I": "I said, 'I am tired'" → "I said that **I** was tired."
 - If the speaker reports the **listener's** words, "you" becomes "I": "You are late" → "He said that **I** was late."
 - If a third person reports what **he** said about himself, "I" becomes "he": "He told me, 'I am busy'" → "He told me that **he** was busy."
 - A **possessive** changes with its pronoun: "my → his/her", "our → their", "your → his/her/my".
@@ -50,7 +51,7 @@ Watch the class: [Narration — pronoun and time changes](https://www.youtube.co
 ## Quick recall
 
 - Pronouns change to match the new speaker and listener.
-- "I" → "he/she" when the speaker reports his own words; "you" → "I".
+- When one speaker reports another's words, that person's "I" → "he/she"; when the speaker reports his own words, "I" stays "I"; "you" → "I".
 - Possessives and demonstratives change with them.
 - now → then, today → that day, tomorrow → the next day, yesterday → the previous day.
 - ago → before; here → there; this → that, these → those.

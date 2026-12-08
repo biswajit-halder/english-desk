@@ -15,7 +15,7 @@ Watch the class: [Narration — tense backshifting](https://www.youtube.com/watc
 
 - A **past** reporting verb shifts the reported tense **back one step**.
 - The shift applies to **simple tenses**, **continuous tenses**, **modals** and **future forms**.
-- **Perfect tenses** do not shift: a present perfect becomes a past perfect, but a past perfect stays a past perfect.
+- The **past perfect** does not shift: a present perfect becomes a past perfect, but a past perfect stays a past perfect.
 
 | Direct | Reported |
 |---|---|
@@ -38,7 +38,7 @@ Watch the class: [Narration — tense backshifting](https://www.youtube.com/watc
 - **Habitual or permanent facts** about the speaker often stay: "He said that he **lives** in Delhi."
 - A **past perfect** stays a past perfect: "She said that she **had finished** the work."
 - A **past perfect continuous** stays: "He said that he **had been working** since morning."
-- A **future perfect** becomes a **past perfect**: "He said that he **would have finished** by then."
+- A **future perfect** becomes the **reported future perfect**: "He said that he **would have finished** by then."
 - A **present perfect continuous** becomes a **past perfect continuous**: "She said that she **had been waiting** for an hour."
 - **Modals of deduction** may stay "must": "He said that she **must be** at home" (a deduction about the present at the time of speaking).
 
@@ -48,7 +48,7 @@ Watch the class: [Narration — tense backshifting](https://www.youtube.com/watc
 - Present perfect → past perfect; past perfect stays.
 - will → would, shall → should, can → could, may → might.
 - Universal truths and habitual facts do not shift.
-- Future perfect → past perfect ("would have done").
+- Future perfect → "would have done"; past perfect stays "had done".
 
 ## Exam traps
 

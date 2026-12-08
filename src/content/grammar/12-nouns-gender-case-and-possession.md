@@ -36,7 +36,7 @@ Watch the class: [Noun — gender, case and possession](https://www.youtube.com/
 - Irregular plurals that do not end in **-s** take **'s**: "**children's** toys", "**men's** club", "**women's** college".
 - A singular noun ending in **-s** still takes **'s**: "the **boss's** car", "**James's** book".
 - For **inanimate** objects, the possessive can be avoided with "of": "the **leg of the table**" is preferred to "the table's leg" in formal writing.
-- A possessive noun is normally followed by a **living** relation for people: "**Ravi's** book" rather than "the book's Ravi".
+- Possession is naturally read from a living owner to a thing: "**Ravi's** book", not "the book's Ravi".
 - The possessive of a person can be used as an adjective before a noun: "**Ravi's** father" — and as a pronoun alone: "the book is **Ravi's**".
 
 ## Quick recall

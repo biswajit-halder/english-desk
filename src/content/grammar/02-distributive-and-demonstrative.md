@@ -14,7 +14,7 @@ Watch the class: [Distributive and demonstrative pronouns](https://www.youtube.c
 ## Distributive pronouns
 
 - **Each** refers to every member of a group **individually** and takes a **singular verb**: "Each of the answers **is** correct."
-- **Every** is an adjective, not a pronoun — it must be followed by a noun: "**Every** student was present."
+- **Every** is a **distributive word**: it takes a **singular** noun after it — "**Every** student was present" — and in its one-word form it cannot stand alone; "**Everyone**" does.
 - "Everyone" and "everybody" are pronouns and take a singular verb: "Everyone **was** there."
 - **Either** means one or the other of two and takes a **singular verb**: "Either answer **is** acceptable."
 - **Neither** means not one nor the other of two and takes a **singular verb**: "Neither of them **knows** the answer."
@@ -29,7 +29,7 @@ Watch the class: [Distributive and demonstrative pronouns](https://www.youtube.c
 - They must agree in number with the noun they replace: "**This** book" but "**These** books".
 - "This" and "that" take a **singular verb**; "these" and "those" take a **plural verb**: "This **is** mine"; "Those **are** hers."
 - In comparisons, use **that** for a singular noun and **those** for a plural noun: "The climate of Delhi is cooler than **that** of Chennai"; "The books here are costlier than **those** there."
-- **Such** and **same** also work as demonstrative pronouns: "Such **was** his anger"; "I shall do the same."
+- **Such** and **same** also work as demonstrative pronouns: "**Such** is life"; "I shall do the same."
 
 ## Quick recall
 
@@ -37,7 +37,7 @@ Watch the class: [Distributive and demonstrative pronouns](https://www.youtube.c
 - Plural verbs: both, these, those, all (people).
 - "Every" needs a noun; "everyone" stands alone.
 - "That" replaces a singular noun in comparisons; "those" replaces a plural noun.
-- "None" follows the noun in its prepositional phrase for sense.
+- "None" takes its verb from the noun in the "of" phrase: "None of the water **is** left"; "None of the boys **are** here."
 
 ## Exam traps
 
