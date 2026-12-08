@@ -82,6 +82,10 @@ export const CSS = `
 html[data-theme="slate"]{color-scheme:dark;${vars(SLATE)}}
 
 *,*::before,*::after{box-sizing:border-box}
+/* The UA rule for [hidden] is a user-agent style, so any author rule beats it.
+   .chip and .overlay both set a display value, which used to leave the empty
+   "next review" chip showing as a bare 22x8 pill under the breadcrumbs. */
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{
   margin:0;background:var(--bg);color:var(--fg);

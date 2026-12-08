@@ -132,6 +132,18 @@ check("front matter is stripped", !chapter.text.includes("topicSlug:") && !chapt
 check("bold becomes strong", chapter.text.includes("<strong>"));
 check("chapter page has the scroll-to-top button", chapter.text.includes('id="to-top"'));
 
+// The "next review" chip starts empty and hidden. The UA rule for [hidden] is a
+// user-agent style, so .chip's display:inline-flex used to beat it and leave a
+// bare 22x8 pill under the breadcrumbs. The global [hidden] rule must stay.
+check(
+  "the hidden attribute overrides component display rules",
+  chapter.text.includes("[hidden]{display:none!important}"),
+);
+check(
+  "the empty next-review chip is marked hidden in the markup",
+  /id="next-review"[^>]*hidden/.test(chapter.text),
+);
+
 // --- fact-checked grammar rules must not drift back --------------------------
 // These lock in the corrections from the grammar content audit. If a rule is
 // ever rewritten, update this block in the same commit.

@@ -127,6 +127,7 @@ await probe("/practice/error-spotting/error-spotting-agreement-and-tense", 200, 
 await probe("/grammar/pronouns/personal-and-reflexive-pronouns", 200, [
   ["practice link", "watch?v=Y5s9vhZYJtc"],
   ["scroll to top", 'id="to-top"'],
+  ["hidden attribute wins over component display", "[hidden]{display:none!important}"],
 ]);
 await probe("/grammar/voice", 200, [["no practice card", "voice"]]);
 
